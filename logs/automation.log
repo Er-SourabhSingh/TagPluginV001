@@ -1,0 +1,772 @@
+2025-06-16 18:49:52 INFO  TC005_CurdOperationOnIssueTag:27 - Starting: login as Admin And Create Dummy Project
+2025-06-16 18:50:03 INFO  TC005_CurdOperationOnIssueTag:35 - Creating dummy project: Test Project For Issue Tag Creating Tag
+2025-06-16 18:50:05 INFO  TC005_CurdOperationOnIssueTag:54 - TC005.1: Verify that user can create tag on issue form
+2025-06-16 18:50:05 INFO  TC005_CurdOperationOnIssueTag:56 - Step 1: Navigate to Issues module
+2025-06-16 18:50:05 INFO  TC005_CurdOperationOnIssueTag:58 - Step 2: Click on New Issue button
+2025-06-16 18:50:06 INFO  TC005_CurdOperationOnIssueTag:60 - Step 3: Fill in Subject and Add Tags
+2025-06-16 18:50:06 INFO  TC005_CurdOperationOnIssueTag:66 - Step 4: Verify that tags appear in the Tag Field
+2025-06-16 18:50:07 INFO  TC005_CurdOperationOnIssueTag:68 - Step 5: Click Create and verify issue detail page tags
+2025-06-16 18:50:07 INFO  TC005_CurdOperationOnIssueTag:72 - Pass: TC005.1: Verify that user can create tag on issue form - successfully executed
+2025-06-16 18:50:07 INFO  TC005_CurdOperationOnIssueTag:82 - TC005.2: Verify that user can create tag on Issue detail page
+2025-06-16 18:50:07 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: On Issue detail page click on add tag button
+2025-06-16 18:50:08 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Create tags
+2025-06-16 18:50:08 INFO  TC005_CurdOperationOnIssueTag:91 - Step 3: Click on Save Btn of Tag
+2025-06-16 18:50:09 ERROR TC005_CurdOperationOnIssueTag:96 - org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=137.0.7151.104)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: '4.29.0', revision: '5fc1ec94cb'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.6'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [5477446fd8faffff53fe9299d5b9ca89, isElementDisplayed {id=f.1D380D36EAF3C568ADF2366ADE6BAE02.d.3390895F434BB3E018D0CF0DA89E228B.e.279}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 137.0.7151.104, chrome: {chromedriverVersion: 137.0.7151.70 (dfa4dc56b2ab..., userDataDir: C:\Users\SOURAB~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52888}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52888/devtoo..., se:cdpVersion: 137.0.7151.104, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (5477446fd8faffff53fe9299d5b9ca89)] -> xpath: //span[@id='tag-form']//a]
+Session ID: 5477446fd8faffff53fe9299d5b9ca89
+2025-06-16 18:50:12 INFO  TC005_CurdOperationOnIssueTag:20 - Starting: login as Admin And Create Dummy Project
+2025-06-16 18:50:23 INFO  TC005_CurdOperationOnIssueTag:32 - Creating dummy project: Test Project For Time Tag Creating Tag
+2025-06-16 18:50:24 INFO  TC005_CurdOperationOnIssueTag:50 - TC006.1: Verify that user can create tag on spent time form
+2025-06-16 18:50:24 INFO  TC005_CurdOperationOnIssueTag:52 - Step 1: Click on Spent time Module
+2025-06-16 18:50:24 INFO  TC005_CurdOperationOnIssueTag:54 - Step 2: Click on add log time btn
+2025-06-16 18:50:25 INFO  TC005_CurdOperationOnIssueTag:56 - Step 3: Fill details
+2025-06-16 18:50:25 INFO  TC005_CurdOperationOnIssueTag:60 - Step 4: Add Tags
+2025-06-16 18:50:29 INFO  TC005_CurdOperationOnIssueTag:68 - Pass: TC006.1: Verify that user can create tag on spent time form - 
+2025-06-16 18:50:29 INFO  TC005_CurdOperationOnIssueTag:78 - TC006.2: Verify that created tags available on tags column in spent time table
+2025-06-16 18:50:29 INFO  TC005_CurdOperationOnIssueTag:80 - Step 1: Click on expand btn
+2025-06-16 18:50:30 INFO  TC005_CurdOperationOnIssueTag:82 - Step 2: Select tag column from available column
+2025-06-16 18:50:30 INFO  TC005_CurdOperationOnIssueTag:84 - Step 3: Click on add column btn
+2025-06-16 18:50:30 INFO  TC005_CurdOperationOnIssueTag:86 - Step 4: Click on apply btn
+2025-06-16 18:50:30 INFO  TC005_CurdOperationOnIssueTag:90 - Pass: TC006.2: Verify that created tags available on tags column in spent time table - successfully executed
+2025-06-16 18:50:30 INFO  TC005_CurdOperationOnIssueTag:104 - TC006.3: Verify that created tags available on time tab of tag configuration page
+2025-06-16 18:50:30 INFO  TC005_CurdOperationOnIssueTag:106 - Step 1: Click on Administrator module
+2025-06-16 18:50:31 INFO  TC005_CurdOperationOnIssueTag:108 - Step 2: Click on plugins
+2025-06-16 18:50:31 INFO  TC005_CurdOperationOnIssueTag:110 - Step 3: Click on configure of tag plugin
+2025-06-16 18:50:31 INFO  TC005_CurdOperationOnIssueTag:112 - Step 4: Click on Time Entry Tab
+2025-06-16 18:50:31 INFO  TC005_CurdOperationOnIssueTag:118 - Pass: TC006.3: Verify that created tags available on time tab of tag configuration page - successfully executed
+2025-06-16 18:50:41 INFO  TC005_CurdOperationOnIssueTag:131 - TC006.4: Verify that admin user can update time tag
+2025-06-16 18:50:41 INFO  TC005_CurdOperationOnIssueTag:133 - Step 1: Click on edit icon of time tag
+2025-06-16 18:50:42 INFO  TC005_CurdOperationOnIssueTag:135 - Step 2: Set updated tag name
+2025-06-16 18:50:42 INFO  TC005_CurdOperationOnIssueTag:137 - Step 3: Click on save btn
+2025-06-16 18:50:42 INFO  TC005_CurdOperationOnIssueTag:140 - Pass: TC006.4: Verify that admin user can update time tag - successfully executed
+2025-06-16 18:50:42 INFO  TC005_CurdOperationOnIssueTag:150 - TC006.5: Verify that admin can delete time tag
+2025-06-16 18:50:42 INFO  TC005_CurdOperationOnIssueTag:152 - Step 1: Click On Time Entery Tab
+2025-06-16 18:50:42 INFO  TC005_CurdOperationOnIssueTag:154 - Step 2: Click On Delete btn of tag
+2025-06-16 18:50:42 INFO  TC005_CurdOperationOnIssueTag:156 - Step 3: Click On Confirm btn
+2025-06-16 18:50:46 INFO  TC005_CurdOperationOnIssueTag:160 - Pass: TC006.5: Verify that admin can delete time tag - successfully executted
+2025-06-16 18:50:46 INFO  TC005_CurdOperationOnIssueTag:170 - TC006.6: Verify delted tag not present on time entry tab
+2025-06-16 18:50:46 INFO  TC005_CurdOperationOnIssueTag:173 - Pass: TC006.6: Verify delted tag not present on time entry tab - successfully executed
+2025-06-16 18:50:46 INFO  TC005_CurdOperationOnIssueTag:185 - TC006.7: Verify delted tag not present on tag filter
+2025-06-16 18:50:46 INFO  TC005_CurdOperationOnIssueTag:187 - Step 1: Click on project module
+2025-06-16 18:50:46 INFO  TC005_CurdOperationOnIssueTag:189 - Step 2: Click on Spent Time module
+2025-06-16 18:50:46 INFO  TC005_CurdOperationOnIssueTag:191 - Step 2: Add tag filter
+2025-06-16 18:50:47 INFO  TC005_CurdOperationOnIssueTag:194 - Pass: TC006.7: Verify delted tag not present on tag filter - successfully executed
+2025-06-16 18:50:49 INFO  TC005_CurdOperationOnIssueTag:25 - Starting: login as Admin And Create Dummy Project and create issue with tags
+2025-06-16 18:51:32 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:32 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:32 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:32 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:33 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:34 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:34 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:34 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:34 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:34 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:34 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:35 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:35 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:35 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:35 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:35 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:36 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:36 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:36 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:36 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:37 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:37 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:37 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:38 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:38 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:38 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:38 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:38 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:39 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:39 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:39 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:39 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:39 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:39 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:40 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:40 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:40 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:40 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:41 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:41 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:41 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:42 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:42 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:42 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:42 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:42 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:43 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:43 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:43 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:43 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:43 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:44 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:44 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:45 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:51:45 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:51:45 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:51:45 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:51:45 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:51:45 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:51:46 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:53:43 INFO  TC005_CurdOperationOnIssueTag:27 - Starting: login as Admin And Create Dummy Project
+2025-06-16 18:53:54 INFO  TC005_CurdOperationOnIssueTag:35 - Creating dummy project: Test Project For Issue Tag Creating Tag
+2025-06-16 18:53:55 INFO  TC005_CurdOperationOnIssueTag:54 - TC005.1: Verify that user can create tag on issue form
+2025-06-16 18:53:55 INFO  TC005_CurdOperationOnIssueTag:56 - Step 1: Navigate to Issues module
+2025-06-16 18:53:56 INFO  TC005_CurdOperationOnIssueTag:58 - Step 2: Click on New Issue button
+2025-06-16 18:53:56 INFO  TC005_CurdOperationOnIssueTag:60 - Step 3: Fill in Subject and Add Tags
+2025-06-16 18:53:56 INFO  TC005_CurdOperationOnIssueTag:66 - Step 4: Verify that tags appear in the Tag Field
+2025-06-16 18:53:57 INFO  TC005_CurdOperationOnIssueTag:68 - Step 5: Click Create and verify issue detail page tags
+2025-06-16 18:53:57 INFO  TC005_CurdOperationOnIssueTag:72 - Pass: TC005.1: Verify that user can create tag on issue form - successfully executed
+2025-06-16 18:53:57 INFO  TC005_CurdOperationOnIssueTag:82 - TC005.2: Verify that user can create tag on Issue detail page
+2025-06-16 18:53:57 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: On Issue detail page click on add tag button
+2025-06-16 18:53:58 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Create tags
+2025-06-16 18:53:58 INFO  TC005_CurdOperationOnIssueTag:91 - Step 3: Click on Save Btn of Tag
+2025-06-16 18:54:02 INFO  TC005_CurdOperationOnIssueTag:95 - TC005.2: Verify that user can create tag on Issue detail page - successfully executed
+2025-06-16 18:54:02 INFO  TC005_CurdOperationOnIssueTag:108 - TC005.3: Verify that created issue tag visible on issue tab of tag configuration
+2025-06-16 18:54:02 INFO  TC005_CurdOperationOnIssueTag:110 - Step 1: Click on Administrator in header
+2025-06-16 18:54:02 INFO  TC005_CurdOperationOnIssueTag:112 - Step 2: Click on plugins
+2025-06-16 18:54:03 INFO  TC005_CurdOperationOnIssueTag:114 - Step 3: Click on cofigure of tag plugin
+2025-06-16 18:54:03 INFO  TC005_CurdOperationOnIssueTag:116 - Step 4: Click on Issue Tab
+2025-06-16 18:54:03 INFO  TC005_CurdOperationOnIssueTag:126 - Pass: TC005.3: Verify that created issue tag visible on issue tab of tag configuration - successfully executed
+2025-06-16 18:54:13 INFO  TC005_CurdOperationOnIssueTag:139 - TC005.4: Verify that admin can update Issue Tag name
+2025-06-16 18:54:13 INFO  TC005_CurdOperationOnIssueTag:141 - Step 1: Click on edit icon of issue tag
+2025-06-16 18:54:14 INFO  TC005_CurdOperationOnIssueTag:143 - Step 2: Update name of issue tag
+2025-06-16 18:54:14 INFO  TC005_CurdOperationOnIssueTag:145 - Step 3: Click on Save Button
+2025-06-16 18:54:14 INFO  TC005_CurdOperationOnIssueTag:148 - Pass: TC005.4: Verify that admin can update Issue Tag name - successfully executed
+2025-06-16 18:54:14 INFO  TC005_CurdOperationOnIssueTag:158 - TC005.5: Verify updated tag name is reflected on issue detail page.
+2025-06-16 18:54:14 INFO  TC005_CurdOperationOnIssueTag:160 - Step 1: Open Issue link on broser
+2025-06-16 18:54:15 INFO  TC005_CurdOperationOnIssueTag:164 - Pass: TC005.5: Verify updated tag name is reflected on issue detail page.- successfully executed
+2025-06-16 18:54:15 INFO  TC005_CurdOperationOnIssueTag:174 - TC005.6: Verify user can remove tag from issue page
+2025-06-16 18:54:15 INFO  TC005_CurdOperationOnIssueTag:176 - Step 1: Open Issue link on broser
+2025-06-16 18:54:16 INFO  TC005_CurdOperationOnIssueTag:178 - Step 2: Click on add tag btn
+2025-06-16 18:54:16 INFO  TC005_CurdOperationOnIssueTag:180 - Step 3: Click on cross icon to remove tags
+2025-06-16 18:54:16 INFO  TC005_CurdOperationOnIssueTag:185 - Step 4: Click on save btn of tag
+2025-06-16 18:54:20 INFO  TC005_CurdOperationOnIssueTag:189 - Pass: TC005.6: Verify user can remove tag from issue page - successfully executed
+2025-06-16 18:54:20 INFO  TC005_CurdOperationOnIssueTag:204 - TC005.7: Verify admin can delete tag from tag configuration
+2025-06-16 18:54:20 INFO  TC005_CurdOperationOnIssueTag:206 - Step 1: Click on Administrator in header
+2025-06-16 18:54:20 INFO  TC005_CurdOperationOnIssueTag:208 - Step 2: Click on plugins
+2025-06-16 18:54:21 INFO  TC005_CurdOperationOnIssueTag:210 - Step 3: Click on configure of tag plugin
+2025-06-16 18:54:21 INFO  TC005_CurdOperationOnIssueTag:212 - Step 4: Click on Issue tab
+2025-06-16 18:54:21 INFO  TC005_CurdOperationOnIssueTag:214 - Step 5: Click on Delete Btn of issue tag
+2025-06-16 18:54:21 INFO  TC005_CurdOperationOnIssueTag:216 - Step 6: Click on Confirm Btn of Delete Popup
+2025-06-16 18:54:21 INFO  TC005_CurdOperationOnIssueTag:219 - Pass: TC005.7: Verify admin can delete tag from tag configuration - successfully executed
+2025-06-16 18:54:21 INFO  TC005_CurdOperationOnIssueTag:229 - TC005.8: Verify deleted tag not visible on issue pages
+2025-06-16 18:54:21 INFO  TC005_CurdOperationOnIssueTag:231 - Step 1: Open Issue link on broser
+2025-06-16 18:54:22 INFO  TC005_CurdOperationOnIssueTag:234 - Pass: TC005.8: Verify deleted tag not visible on issue pages - successfully executed
+2025-06-16 18:54:22 INFO  TC005_CurdOperationOnIssueTag:246 - TC005.9: Verify deleted tag not available on tag dropdown
+2025-06-16 18:54:22 INFO  TC005_CurdOperationOnIssueTag:248 - Step 1: Open Issues in header
+2025-06-16 18:54:22 INFO  TC005_CurdOperationOnIssueTag:250 - Step 2: Add Tag Filter
+2025-06-16 18:54:23 INFO  TC005_CurdOperationOnIssueTag:253 - Pass: TC005.9: Verify deleted tag not available on tag dropdwon - successfully executed
+2025-06-16 18:54:25 INFO  TC005_CurdOperationOnIssueTag:20 - Starting: login as Admin And Create Dummy Project
+2025-06-16 18:54:36 INFO  TC005_CurdOperationOnIssueTag:32 - Creating dummy project: Test Project For Time Tag Creating Tag
+2025-06-16 18:54:37 INFO  TC005_CurdOperationOnIssueTag:50 - TC006.1: Verify that user can create tag on spent time form
+2025-06-16 18:54:37 INFO  TC005_CurdOperationOnIssueTag:52 - Step 1: Click on Spent time Module
+2025-06-16 18:54:37 INFO  TC005_CurdOperationOnIssueTag:54 - Step 2: Click on add log time btn
+2025-06-16 18:54:37 INFO  TC005_CurdOperationOnIssueTag:56 - Step 3: Fill details
+2025-06-16 18:54:38 INFO  TC005_CurdOperationOnIssueTag:60 - Step 4: Add Tags
+2025-06-16 18:54:41 INFO  TC005_CurdOperationOnIssueTag:68 - Pass: TC006.1: Verify that user can create tag on spent time form - 
+2025-06-16 18:54:41 INFO  TC005_CurdOperationOnIssueTag:78 - TC006.2: Verify that created tags available on tags column in spent time table
+2025-06-16 18:54:41 INFO  TC005_CurdOperationOnIssueTag:80 - Step 1: Click on expand btn
+2025-06-16 18:54:42 INFO  TC005_CurdOperationOnIssueTag:82 - Step 2: Select tag column from available column
+2025-06-16 18:54:42 INFO  TC005_CurdOperationOnIssueTag:84 - Step 3: Click on add column btn
+2025-06-16 18:54:42 INFO  TC005_CurdOperationOnIssueTag:86 - Step 4: Click on apply btn
+2025-06-16 18:54:42 INFO  TC005_CurdOperationOnIssueTag:90 - Pass: TC006.2: Verify that created tags available on tags column in spent time table - successfully executed
+2025-06-16 18:54:42 INFO  TC005_CurdOperationOnIssueTag:104 - TC006.3: Verify that created tags available on time tab of tag configuration page
+2025-06-16 18:54:42 INFO  TC005_CurdOperationOnIssueTag:106 - Step 1: Click on Administrator module
+2025-06-16 18:54:43 INFO  TC005_CurdOperationOnIssueTag:108 - Step 2: Click on plugins
+2025-06-16 18:54:43 INFO  TC005_CurdOperationOnIssueTag:110 - Step 3: Click on configure of tag plugin
+2025-06-16 18:54:43 INFO  TC005_CurdOperationOnIssueTag:112 - Step 4: Click on Time Entry Tab
+2025-06-16 18:54:43 INFO  TC005_CurdOperationOnIssueTag:118 - Pass: TC006.3: Verify that created tags available on time tab of tag configuration page - successfully executed
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:131 - TC006.4: Verify that admin user can update time tag
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:133 - Step 1: Click on edit icon of time tag
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:135 - Step 2: Set updated tag name
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:137 - Step 3: Click on save btn
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:140 - Pass: TC006.4: Verify that admin user can update time tag - successfully executed
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:150 - TC006.5: Verify that admin can delete time tag
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:152 - Step 1: Click On Time Entery Tab
+2025-06-16 18:54:54 INFO  TC005_CurdOperationOnIssueTag:154 - Step 2: Click On Delete btn of tag
+2025-06-16 18:54:55 INFO  TC005_CurdOperationOnIssueTag:156 - Step 3: Click On Confirm btn
+2025-06-16 18:54:58 INFO  TC005_CurdOperationOnIssueTag:160 - Pass: TC006.5: Verify that admin can delete time tag - successfully executted
+2025-06-16 18:54:58 INFO  TC005_CurdOperationOnIssueTag:170 - TC006.6: Verify delted tag not present on time entry tab
+2025-06-16 18:54:58 INFO  TC005_CurdOperationOnIssueTag:173 - Pass: TC006.6: Verify delted tag not present on time entry tab - successfully executed
+2025-06-16 18:54:58 INFO  TC005_CurdOperationOnIssueTag:185 - TC006.7: Verify delted tag not present on tag filter
+2025-06-16 18:54:58 INFO  TC005_CurdOperationOnIssueTag:187 - Step 1: Click on project module
+2025-06-16 18:54:58 INFO  TC005_CurdOperationOnIssueTag:189 - Step 2: Click on Spent Time module
+2025-06-16 18:54:59 INFO  TC005_CurdOperationOnIssueTag:191 - Step 2: Add tag filter
+2025-06-16 18:54:59 INFO  TC005_CurdOperationOnIssueTag:194 - Pass: TC006.7: Verify delted tag not present on tag filter - successfully executed
+2025-06-16 18:55:01 INFO  TC005_CurdOperationOnIssueTag:25 - Starting: login as Admin And Create Dummy Project and create issue with tags
+2025-06-16 18:55:44 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:44 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:44 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:44 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:44 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:45 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:45 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:45 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:45 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:45 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:46 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:46 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:46 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:46 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:46 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:47 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:47 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:48 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:48 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:48 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:48 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:48 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:48 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:49 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:49 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:49 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:49 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:49 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:50 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:50 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:50 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:50 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:50 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:50 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:51 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:51 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:51 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:51 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:51 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:52 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:52 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:52 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:52 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:52 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:53 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:53 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:53 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:54 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:54 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:54 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:54 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:54 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:54 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:55 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:55:55 INFO  TC005_CurdOperationOnIssueTag:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 18:55:55 INFO  TC005_CurdOperationOnIssueTag:84 - Step 1: Select Tags filter
+2025-06-16 18:55:55 INFO  TC005_CurdOperationOnIssueTag:86 - Step 2: Select tag from tags dropdown
+2025-06-16 18:55:55 INFO  TC005_CurdOperationOnIssueTag:88 - Step 3: Click on Apply btn
+2025-06-16 18:55:55 INFO  TC005_CurdOperationOnIssueTag:91 - Step 4: set actutal output
+2025-06-16 18:55:56 INFO  TC005_CurdOperationOnIssueTag:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 18:56:40 INFO  TC001_VerifyTagPluginInstallationAndDetails:23 - login as admin go to administration -> users list page
+2025-06-16 18:56:42 INFO  TC001_VerifyTagPluginInstallationAndDetails:37 - TC001.1: Verify the TagPlugin is installed
+2025-06-16 18:56:42 INFO  TC001_VerifyTagPluginInstallationAndDetails:42 - Pass: Title and Description of Tag plugin is Same
+2025-06-16 18:56:42 INFO  TC001_VerifyTagPluginInstallationAndDetails:52 - TC001.2: Verify Urls of knowledge base page and Author page of Tag plugin
+2025-06-16 18:56:46 INFO  TC001_VerifyTagPluginInstallationAndDetails:57 - Pass: Successfully navigated to the Tag Knowledge Base page.
+2025-06-16 18:56:50 INFO  TC001_VerifyTagPluginInstallationAndDetails:63 - Pass: Successfully navigated to the Tag Author's page.
+2025-06-16 18:56:50 INFO  TC001_VerifyTagPluginInstallationAndDetails:73 - TC001.3: Verify Tag plugins Version (1.0.3)
+2025-06-16 18:56:50 INFO  TC001_VerifyTagPluginInstallationAndDetails:76 - Pass: Tag plugins Version is (1.0.3)
+2025-06-16 18:56:50 INFO  TC001_VerifyTagPluginInstallationAndDetails:86 - TC001.4: Verify Tag plugins Configuration Avaiable
+2025-06-16 18:56:50 INFO  TC001_VerifyTagPluginInstallationAndDetails:89 - Pass: Tag plugins Configuration Avaiable
+2025-06-16 18:56:50 INFO  TC001_VerifyTagPluginInstallationAndDetails:100 - TC001.5: Verify that after clicking the 'Configure' button, the admin is redirected to the Tag Plugin Configuration page.
+2025-06-16 18:56:50 INFO  TC001_VerifyTagPluginInstallationAndDetails:104 - Pass: the admin is redirected to the Tag Plugin Configuration page Successfully after clicking on configuration
+2025-06-16 18:56:51 INFO  TC002_ProjectTagsDDT:26 - Precondition: login as admin go to Projects page
+2025-06-16 18:56:52 INFO  TC002_ProjectTagsDDT:42 - TC002.1: Check that tags created and added in tags field as list on project.
+2025-06-16 18:57:03 INFO  TC002_ProjectTagsDDT:56 - Step 1.1: Click On add project btn
+2025-06-16 18:57:03 INFO  TC002_ProjectTagsDDT:58 - Step 1.2: Enter project Name
+2025-06-16 18:57:04 INFO  TC002_ProjectTagsDDT:60 - Step 1.3: Enter Tags in tag filed on project form
+2025-06-16 18:57:04 INFO  TC002_ProjectTagsDDT:66 - Pass: Tag Creation on Creating project
+2025-06-16 18:57:05 INFO  TC002_ProjectTagsDDT:56 - Step 2.1: Click On add project btn
+2025-06-16 18:57:05 INFO  TC002_ProjectTagsDDT:58 - Step 2.2: Enter project Name
+2025-06-16 18:57:06 INFO  TC002_ProjectTagsDDT:60 - Step 2.3: Enter Tags in tag filed on project form
+2025-06-16 18:57:06 INFO  TC002_ProjectTagsDDT:66 - Pass: Tag Creation on Creating project
+2025-06-16 18:57:08 INFO  TC002_ProjectTagsDDT:56 - Step 3.1: Click On add project btn
+2025-06-16 18:57:08 INFO  TC002_ProjectTagsDDT:58 - Step 3.2: Enter project Name
+2025-06-16 18:57:08 INFO  TC002_ProjectTagsDDT:60 - Step 3.3: Enter Tags in tag filed on project form
+2025-06-16 18:57:09 INFO  TC002_ProjectTagsDDT:66 - Pass: Tag Creation on Creating project
+2025-06-16 18:57:10 INFO  TC002_ProjectTagsDDT:56 - Step 4.1: Click On add project btn
+2025-06-16 18:57:10 INFO  TC002_ProjectTagsDDT:58 - Step 4.2: Enter project Name
+2025-06-16 18:57:10 INFO  TC002_ProjectTagsDDT:60 - Step 4.3: Enter Tags in tag filed on project form
+2025-06-16 18:57:11 INFO  TC002_ProjectTagsDDT:66 - Pass: Tag Creation on Creating project
+2025-06-16 18:57:12 INFO  TC002_ProjectTagsDDT:56 - Step 5.1: Click On add project btn
+2025-06-16 18:57:12 INFO  TC002_ProjectTagsDDT:58 - Step 5.2: Enter project Name
+2025-06-16 18:57:12 INFO  TC002_ProjectTagsDDT:60 - Step 5.3: Enter Tags in tag filed on project form
+2025-06-16 18:57:13 INFO  TC002_ProjectTagsDDT:66 - Pass: Tag Creation on Creating project
+2025-06-16 18:57:14 INFO  TC002_ProjectTagsDDT:82 - TC002.2: Verify that Created tag available in tags column
+2025-06-16 18:57:14 INFO  TC002_ProjectTagsDDT:86 - Step 1: Click on Projects
+2025-06-16 18:57:15 INFO  TC002_ProjectTagsDDT:88 - Step 1: Click on Expand btn in filter section
+2025-06-16 18:57:15 INFO  TC002_ProjectTagsDDT:90 - Step 2: Select list Radio Btn
+2025-06-16 18:57:15 INFO  TC002_ProjectTagsDDT:92 - Step 3: Select Tag Option From Available Option
+2025-06-16 18:57:15 INFO  TC002_ProjectTagsDDT:94 - Step 4: Click On Add Column Btn to Move tag from available to slected Column
+2025-06-16 18:57:15 INFO  TC002_ProjectTagsDDT:96 - Step 5: Click on Apply
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:105 - Pass TC002.2 : Tags column available and created tags for the project also available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:82 - TC002.2: Verify that Created tag available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:105 - Pass TC002.2 : Tags column available and created tags for the project also available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:82 - TC002.2: Verify that Created tag available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:105 - Pass TC002.2 : Tags column available and created tags for the project also available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:82 - TC002.2: Verify that Created tag available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:105 - Pass TC002.2 : Tags column available and created tags for the project also available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:82 - TC002.2: Verify that Created tag available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:105 - Pass TC002.2 : Tags column available and created tags for the project also available in tags column
+2025-06-16 18:57:16 INFO  TC002_ProjectTagsDDT:116 - TC002.3: Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:17 INFO  TC002_ProjectTagsDDT:121 - Step 1: Select Tag Fiter From Add Filter Dropdown
+2025-06-16 18:57:17 INFO  TC002_ProjectTagsDDT:123 - Step 2: Select [Ljava.lang.String;@7f2c57fe
+2025-06-16 18:57:17 INFO  TC002_ProjectTagsDDT:125 - Step 3: Click on Apply btn
+2025-06-16 18:57:17 INFO  TC002_ProjectTagsDDT:129 - Step 4: Set Actual Resul in Excel File
+2025-06-16 18:57:18 INFO  TC002_ProjectTagsDDT:131 - Step 5: Click on Clear btn
+2025-06-16 18:57:18 INFO  TC002_ProjectTagsDDT:134 - Pass: TC002.3 : Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:18 INFO  TC002_ProjectTagsDDT:116 - TC002.3: Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:18 INFO  TC002_ProjectTagsDDT:121 - Step 1: Select Tag Fiter From Add Filter Dropdown
+2025-06-16 18:57:18 INFO  TC002_ProjectTagsDDT:123 - Step 2: Select [Ljava.lang.String;@10d18696
+2025-06-16 18:57:19 INFO  TC002_ProjectTagsDDT:125 - Step 3: Click on Apply btn
+2025-06-16 18:57:19 INFO  TC002_ProjectTagsDDT:129 - Step 4: Set Actual Resul in Excel File
+2025-06-16 18:57:19 INFO  TC002_ProjectTagsDDT:131 - Step 5: Click on Clear btn
+2025-06-16 18:57:19 INFO  TC002_ProjectTagsDDT:134 - Pass: TC002.3 : Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:19 INFO  TC002_ProjectTagsDDT:116 - TC002.3: Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:19 INFO  TC002_ProjectTagsDDT:121 - Step 1: Select Tag Fiter From Add Filter Dropdown
+2025-06-16 18:57:20 INFO  TC002_ProjectTagsDDT:123 - Step 2: Select [Ljava.lang.String;@7f22687e
+2025-06-16 18:57:20 INFO  TC002_ProjectTagsDDT:125 - Step 3: Click on Apply btn
+2025-06-16 18:57:20 INFO  TC002_ProjectTagsDDT:129 - Step 4: Set Actual Resul in Excel File
+2025-06-16 18:57:20 INFO  TC002_ProjectTagsDDT:131 - Step 5: Click on Clear btn
+2025-06-16 18:57:21 INFO  TC002_ProjectTagsDDT:134 - Pass: TC002.3 : Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:21 INFO  TC002_ProjectTagsDDT:116 - TC002.3: Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:21 INFO  TC002_ProjectTagsDDT:121 - Step 1: Select Tag Fiter From Add Filter Dropdown
+2025-06-16 18:57:21 INFO  TC002_ProjectTagsDDT:123 - Step 2: Select [Ljava.lang.String;@73d62b5
+2025-06-16 18:57:42 INFO  TC002_ProjectTagsDDT:125 - Step 3: Click on Apply btn
+2025-06-16 18:57:42 INFO  TC002_ProjectTagsDDT:129 - Step 4: Set Actual Resul in Excel File
+2025-06-16 18:57:42 INFO  TC002_ProjectTagsDDT:131 - Step 5: Click on Clear btn
+2025-06-16 18:57:43 INFO  TC002_ProjectTagsDDT:116 - TC002.3: Verify that project filter on the baisis of Selected tags
+2025-06-16 18:57:43 INFO  TC002_ProjectTagsDDT:121 - Step 1: Select Tag Fiter From Add Filter Dropdown
+2025-06-16 18:57:43 INFO  TC002_ProjectTagsDDT:123 - Step 2: Select [Ljava.lang.String;@1c7cd434
+2025-06-16 18:58:04 INFO  TC002_ProjectTagsDDT:125 - Step 3: Click on Apply btn
+2025-06-16 18:58:04 INFO  TC002_ProjectTagsDDT:129 - Step 4: Set Actual Resul in Excel File
+2025-06-16 18:58:04 INFO  TC002_ProjectTagsDDT:131 - Step 5: Click on Clear btn
+2025-06-16 18:58:05 INFO  TC002_ProjectTagsDDT:143 - TC002.4: Verify that the created tags for a project are visible under the Tags Plugin Configuration's Project tab
+2025-06-16 18:58:05 INFO  TC002_ProjectTagsDDT:150 - Step 1: Click on administrator
+2025-06-16 18:58:05 INFO  TC002_ProjectTagsDDT:152 - Step 2: Click on Plugin
+2025-06-16 18:58:05 INFO  TC002_ProjectTagsDDT:154 - Step 3: Click on Tag Plugin's Configure
+2025-06-16 18:58:05 INFO  TC002_ProjectTagsDDT:156 - Step 4: click on Project Tab
+2025-06-16 18:58:06 INFO  TC002_ProjectTagsDDT:161 - Pass: TC002.4: Verify that the created tags for a project are visible under the Tags Plugin Configuration's Project tab
+2025-06-16 18:58:23 INFO  TC002_ProjectTagsDDT:24 - Preconditions: If Project Not Created then Create Project Name with TestTags and add user with roles and if not created simply open the project
+2025-06-16 18:58:23 INFO  TC002_ProjectTagsDDT:26 - Pre 1: Login As admin
+2025-06-16 18:58:24 INFO  TC002_ProjectTagsDDT:35 - Pre 2: Check that project ProjectTags is already exist or not
+2025-06-16 18:58:34 INFO  TC002_ProjectTagsDDT:37 - Pre 3: Click on add project btn
+2025-06-16 18:58:35 INFO  TC002_ProjectTagsDDT:39 - Pre 4: Enter Project Name
+2025-06-16 18:58:35 INFO  TC002_ProjectTagsDDT:41 - Pre 5: Enter Tag
+2025-06-16 18:58:35 INFO  TC002_ProjectTagsDDT:43 - Pre 6: Click on enter
+2025-06-16 18:58:35 INFO  TC002_ProjectTagsDDT:45 - Pre 7: Click on create btn
+2025-06-16 18:58:35 INFO  TC002_ProjectTagsDDT:47 - Pre 8: Click on Memeber Tab
+2025-06-16 18:58:46 INFO  TC002_ProjectTagsDDT:60 - Pre 9.1: Check that memebrs is added or not
+2025-06-16 18:58:56 INFO  TC002_ProjectTagsDDT:62 - Pre 10.1: Click on add new memeber btn
+2025-06-16 18:58:56 INFO  TC002_ProjectTagsDDT:64 - Pre 11.1: Select memeber
+2025-06-16 18:58:57 INFO  TC002_ProjectTagsDDT:66 - Pre 12.1: Select Role
+2025-06-16 18:58:57 INFO  TC002_ProjectTagsDDT:68 - Pre 13.1: Click on add btn of member
+2025-06-16 18:58:57 INFO  TC002_ProjectTagsDDT:60 - Pre 9.2: Check that memebrs is added or not
+2025-06-16 18:58:57 INFO  TC002_ProjectTagsDDT:62 - Pre 10.2: Click on add new memeber btn
+2025-06-16 18:58:58 INFO  TC002_ProjectTagsDDT:64 - Pre 11.2: Select memeber
+2025-06-16 18:58:58 INFO  TC002_ProjectTagsDDT:66 - Pre 12.2: Select Role
+2025-06-16 18:58:58 INFO  TC002_ProjectTagsDDT:68 - Pre 13.2: Click on add btn of member
+2025-06-16 18:58:58 INFO  TC002_ProjectTagsDDT:60 - Pre 9.3: Check that memebrs is added or not
+2025-06-16 18:58:59 INFO  TC002_ProjectTagsDDT:62 - Pre 10.3: Click on add new memeber btn
+2025-06-16 18:58:59 INFO  TC002_ProjectTagsDDT:64 - Pre 11.3: Select memeber
+2025-06-16 18:58:59 INFO  TC002_ProjectTagsDDT:66 - Pre 12.3: Select Role
+2025-06-16 18:58:59 INFO  TC002_ProjectTagsDDT:68 - Pre 13.3: Click on add btn of member
+2025-06-16 18:59:00 INFO  TC002_ProjectTagsDDT:60 - Pre 9.4: Check that memebrs is added or not
+2025-06-16 18:59:00 INFO  TC002_ProjectTagsDDT:62 - Pre 10.4: Click on add new memeber btn
+2025-06-16 18:59:00 INFO  TC002_ProjectTagsDDT:64 - Pre 11.4: Select memeber
+2025-06-16 18:59:00 INFO  TC002_ProjectTagsDDT:66 - Pre 12.4: Select Role
+2025-06-16 18:59:00 INFO  TC002_ProjectTagsDDT:68 - Pre 13.4: Click on add btn of member
+2025-06-16 18:59:01 INFO  TC002_ProjectTagsDDT:60 - Pre 9.5: Check that memebrs is added or not
+2025-06-16 18:59:01 INFO  TC002_ProjectTagsDDT:62 - Pre 10.5: Click on add new memeber btn
+2025-06-16 18:59:01 INFO  TC002_ProjectTagsDDT:64 - Pre 11.5: Select memeber
+2025-06-16 18:59:02 INFO  TC002_ProjectTagsDDT:66 - Pre 12.5: Select Role
+2025-06-16 18:59:02 INFO  TC002_ProjectTagsDDT:68 - Pre 13.5: Click on add btn of member
+2025-06-16 18:59:02 INFO  TC002_ProjectTagsDDT:74 - Pre 14: Click on logout
+2025-06-16 18:59:02 INFO  TC002_ProjectTagsDDT:95 - TC003.1: Validate Manage Issue Tag Permission on issue creation form
+2025-06-16 18:59:02 INFO  TC002_ProjectTagsDDT:98 - Step 1: Enter user name editor_user
+2025-06-16 18:59:02 INFO  TC002_ProjectTagsDDT:100 - Step 2: Enter password
+2025-06-16 18:59:02 INFO  TC002_ProjectTagsDDT:102 - Step 3: Click on login btn
+2025-06-16 18:59:03 INFO  TC002_ProjectTagsDDT:104 - Step 4: Click on projects in header
+2025-06-16 18:59:03 INFO  TC002_ProjectTagsDDT:106 - Step 5: Enter user name editor_user
+2025-06-16 18:59:03 INFO  TC002_ProjectTagsDDT:107 - Step 6: Click Project Tags to open
+2025-06-16 18:59:04 INFO  TC002_ProjectTagsDDT:109 - Step 7: Click on Issue in header
+2025-06-16 18:59:04 INFO  TC002_ProjectTagsDDT:111 - Step 8: Click Add New Issue Btn
+2025-06-16 18:59:04 INFO  TC002_ProjectTagsDDT:114 - Step 9: Set Reult in Excel file
+2025-06-16 18:59:05 INFO  TC002_ProjectTagsDDT:95 - TC003.1: Validate Manage Issue Tag Permission on issue creation form
+2025-06-16 18:59:05 INFO  TC002_ProjectTagsDDT:98 - Step 1: Enter user name viewer_user
+2025-06-16 18:59:05 INFO  TC002_ProjectTagsDDT:100 - Step 2: Enter password
+2025-06-16 18:59:05 INFO  TC002_ProjectTagsDDT:102 - Step 3: Click on login btn
+2025-06-16 18:59:05 INFO  TC002_ProjectTagsDDT:104 - Step 4: Click on projects in header
+2025-06-16 18:59:06 INFO  TC002_ProjectTagsDDT:106 - Step 5: Enter user name viewer_user
+2025-06-16 18:59:06 INFO  TC002_ProjectTagsDDT:107 - Step 6: Click Project Tags to open
+2025-06-16 18:59:06 INFO  TC002_ProjectTagsDDT:109 - Step 7: Click on Issue in header
+2025-06-16 18:59:06 INFO  TC002_ProjectTagsDDT:111 - Step 8: Click Add New Issue Btn
+2025-06-16 18:59:07 INFO  TC002_ProjectTagsDDT:114 - Step 9: Set Reult in Excel file
+2025-06-16 18:59:17 INFO  TC002_ProjectTagsDDT:95 - TC003.1: Validate Manage Issue Tag Permission on issue creation form
+2025-06-16 18:59:17 INFO  TC002_ProjectTagsDDT:98 - Step 1: Enter user name tester_user
+2025-06-16 18:59:17 INFO  TC002_ProjectTagsDDT:100 - Step 2: Enter password
+2025-06-16 18:59:17 INFO  TC002_ProjectTagsDDT:102 - Step 3: Click on login btn
+2025-06-16 18:59:18 INFO  TC002_ProjectTagsDDT:104 - Step 4: Click on projects in header
+2025-06-16 18:59:18 INFO  TC002_ProjectTagsDDT:106 - Step 5: Enter user name tester_user
+2025-06-16 18:59:18 INFO  TC002_ProjectTagsDDT:107 - Step 6: Click Project Tags to open
+2025-06-16 18:59:18 INFO  TC002_ProjectTagsDDT:109 - Step 7: Click on Issue in header
+2025-06-16 18:59:19 INFO  TC002_ProjectTagsDDT:111 - Step 8: Click Add New Issue Btn
+2025-06-16 18:59:19 INFO  TC002_ProjectTagsDDT:114 - Step 9: Set Reult in Excel file
+2025-06-16 18:59:20 INFO  TC002_ProjectTagsDDT:95 - TC003.1: Validate Manage Issue Tag Permission on issue creation form
+2025-06-16 18:59:20 INFO  TC002_ProjectTagsDDT:98 - Step 1: Enter user name guest_user
+2025-06-16 18:59:20 INFO  TC002_ProjectTagsDDT:100 - Step 2: Enter password
+2025-06-16 18:59:20 INFO  TC002_ProjectTagsDDT:102 - Step 3: Click on login btn
+2025-06-16 18:59:20 INFO  TC002_ProjectTagsDDT:104 - Step 4: Click on projects in header
+2025-06-16 18:59:20 INFO  TC002_ProjectTagsDDT:106 - Step 5: Enter user name guest_user
+2025-06-16 18:59:20 INFO  TC002_ProjectTagsDDT:107 - Step 6: Click Project Tags to open
+2025-06-16 18:59:21 INFO  TC002_ProjectTagsDDT:109 - Step 7: Click on Issue in header
+2025-06-16 18:59:21 INFO  TC002_ProjectTagsDDT:111 - Step 8: Click Add New Issue Btn
+2025-06-16 18:59:21 INFO  TC002_ProjectTagsDDT:114 - Step 9: Set Reult in Excel file
+2025-06-16 18:59:32 INFO  TC002_ProjectTagsDDT:95 - TC003.1: Validate Manage Issue Tag Permission on issue creation form
+2025-06-16 18:59:32 INFO  TC002_ProjectTagsDDT:98 - Step 1: Enter user name user5
+2025-06-16 18:59:32 INFO  TC002_ProjectTagsDDT:100 - Step 2: Enter password
+2025-06-16 18:59:32 INFO  TC002_ProjectTagsDDT:102 - Step 3: Click on login btn
+2025-06-16 18:59:32 INFO  TC002_ProjectTagsDDT:104 - Step 4: Click on projects in header
+2025-06-16 18:59:33 INFO  TC002_ProjectTagsDDT:106 - Step 5: Enter user name user5
+2025-06-16 18:59:33 INFO  TC002_ProjectTagsDDT:107 - Step 6: Click Project Tags to open
+2025-06-16 18:59:33 INFO  TC002_ProjectTagsDDT:109 - Step 7: Click on Issue in header
+2025-06-16 18:59:33 INFO  TC002_ProjectTagsDDT:111 - Step 8: Click Add New Issue Btn
+2025-06-16 18:59:34 INFO  TC002_ProjectTagsDDT:114 - Step 9: Set Reult in Excel file
+2025-06-16 18:59:44 INFO  TC002_ProjectTagsDDT:131 - TC003.2: Validate Manage Issue Tag Permission on issue Detail Page
+2025-06-16 18:59:44 INFO  TC002_ProjectTagsDDT:133 - Pre-Condition: Create issue inside a project and get url of created issue
+2025-06-16 18:59:44 INFO  TC002_ProjectTagsDDT:134 - Pre 1: Enter admin user name
+2025-06-16 18:59:44 INFO  TC002_ProjectTagsDDT:136 - Pre 2: Enter password
+2025-06-16 18:59:44 INFO  TC002_ProjectTagsDDT:138 - Pre 3: Click on login btn
+2025-06-16 18:59:45 INFO  TC002_ProjectTagsDDT:140 - Pre 4: Click on projects in header
+2025-06-16 18:59:45 INFO  TC002_ProjectTagsDDT:142 - Pre 5: Click on prject name
+2025-06-16 18:59:45 INFO  TC002_ProjectTagsDDT:144 - Pre 6: Click on issues in header
+2025-06-16 18:59:46 INFO  TC002_ProjectTagsDDT:146 - Pre 7: Click on add new issue btn
+2025-06-16 18:59:46 INFO  TC002_ProjectTagsDDT:148 - Pre 8: Enter subject name
+2025-06-16 18:59:46 INFO  TC002_ProjectTagsDDT:150 - Pre 9: Click on create btn
+2025-06-16 18:59:46 INFO  TC002_ProjectTagsDDT:152 - Pre 10: get url of issue after creating
+2025-06-16 18:59:47 INFO  TC002_ProjectTagsDDT:154 - Pre 10: Click on logout
+2025-06-16 18:59:47 INFO  TC002_ProjectTagsDDT:160 - Steps:
+2025-06-16 18:59:47 INFO  TC002_ProjectTagsDDT:164 - Step 1.1: Enter user name
+2025-06-16 18:59:47 INFO  TC002_ProjectTagsDDT:166 - Step 2.1: Enter password
+2025-06-16 18:59:47 INFO  TC002_ProjectTagsDDT:168 - Step 3.1: Click on login btn
+2025-06-16 18:59:48 INFO  TC002_ProjectTagsDDT:170 - Step 4.1: Open Issue detail page url
+2025-06-16 18:59:48 INFO  TC002_ProjectTagsDDT:174 - Step 5.1: Set Result in Excel file
+2025-06-16 18:59:48 INFO  TC002_ProjectTagsDDT:164 - Step 1.2: Enter user name
+2025-06-16 18:59:48 INFO  TC002_ProjectTagsDDT:166 - Step 2.2: Enter password
+2025-06-16 18:59:48 INFO  TC002_ProjectTagsDDT:168 - Step 3.2: Click on login btn
+2025-06-16 18:59:49 INFO  TC002_ProjectTagsDDT:170 - Step 4.2: Open Issue detail page url
+2025-06-16 18:59:59 INFO  TC002_ProjectTagsDDT:174 - Step 5.2: Set Result in Excel file
+2025-06-16 18:59:59 INFO  TC002_ProjectTagsDDT:164 - Step 1.3: Enter user name
+2025-06-16 19:00:00 INFO  TC002_ProjectTagsDDT:166 - Step 2.3: Enter password
+2025-06-16 19:00:00 INFO  TC002_ProjectTagsDDT:168 - Step 3.3: Click on login btn
+2025-06-16 19:00:00 INFO  TC002_ProjectTagsDDT:170 - Step 4.3: Open Issue detail page url
+2025-06-16 19:00:00 INFO  TC002_ProjectTagsDDT:174 - Step 5.3: Set Result in Excel file
+2025-06-16 19:00:01 INFO  TC002_ProjectTagsDDT:164 - Step 1.4: Enter user name
+2025-06-16 19:00:01 INFO  TC002_ProjectTagsDDT:166 - Step 2.4: Enter password
+2025-06-16 19:00:01 INFO  TC002_ProjectTagsDDT:168 - Step 3.4: Click on login btn
+2025-06-16 19:00:01 INFO  TC002_ProjectTagsDDT:170 - Step 4.4: Open Issue detail page url
+2025-06-16 19:00:12 INFO  TC002_ProjectTagsDDT:174 - Step 5.4: Set Result in Excel file
+2025-06-16 19:00:12 INFO  TC002_ProjectTagsDDT:164 - Step 1.5: Enter user name
+2025-06-16 19:00:12 INFO  TC002_ProjectTagsDDT:166 - Step 2.5: Enter password
+2025-06-16 19:00:12 INFO  TC002_ProjectTagsDDT:168 - Step 3.5: Click on login btn
+2025-06-16 19:00:12 INFO  TC002_ProjectTagsDDT:170 - Step 4.5: Open Issue detail page url
+2025-06-16 19:00:23 INFO  TC002_ProjectTagsDDT:174 - Step 5.5: Set Result in Excel file
+2025-06-16 19:00:23 INFO  TC002_ProjectTagsDDT:204 - TC003.3: Validate Manage Project Tag Permission on Project Form Page
+2025-06-16 19:00:23 INFO  TC002_ProjectTagsDDT:206 - Step 1: Enter user name
+2025-06-16 19:00:23 INFO  TC002_ProjectTagsDDT:208 - Step 2: Enter password
+2025-06-16 19:00:23 INFO  TC002_ProjectTagsDDT:210 - Step 3: Click on login btn
+2025-06-16 19:00:24 INFO  TC002_ProjectTagsDDT:212 - Step 4: Click on projects in header
+2025-06-16 19:00:24 INFO  TC002_ProjectTagsDDT:214 - Step 5: Click on add new project btn
+2025-06-16 19:00:24 INFO  TC002_ProjectTagsDDT:217 - Step 6: Set Result in excel file
+2025-06-16 19:00:25 INFO  TC002_ProjectTagsDDT:219 - Step 7: Click on logout
+2025-06-16 19:00:25 INFO  TC002_ProjectTagsDDT:204 - TC003.3: Validate Manage Project Tag Permission on Project Form Page
+2025-06-16 19:00:25 INFO  TC002_ProjectTagsDDT:206 - Step 1: Enter user name
+2025-06-16 19:00:25 INFO  TC002_ProjectTagsDDT:208 - Step 2: Enter password
+2025-06-16 19:00:25 INFO  TC002_ProjectTagsDDT:210 - Step 3: Click on login btn
+2025-06-16 19:00:25 INFO  TC002_ProjectTagsDDT:212 - Step 4: Click on projects in header
+2025-06-16 19:00:26 INFO  TC002_ProjectTagsDDT:214 - Step 5: Click on add new project btn
+2025-06-16 19:00:26 INFO  TC002_ProjectTagsDDT:217 - Step 6: Set Result in excel file
+2025-06-16 19:00:26 INFO  TC002_ProjectTagsDDT:219 - Step 7: Click on logout
+2025-06-16 19:00:26 INFO  TC002_ProjectTagsDDT:204 - TC003.3: Validate Manage Project Tag Permission on Project Form Page
+2025-06-16 19:00:26 INFO  TC002_ProjectTagsDDT:206 - Step 1: Enter user name
+2025-06-16 19:00:27 INFO  TC002_ProjectTagsDDT:208 - Step 2: Enter password
+2025-06-16 19:00:27 INFO  TC002_ProjectTagsDDT:210 - Step 3: Click on login btn
+2025-06-16 19:00:27 INFO  TC002_ProjectTagsDDT:212 - Step 4: Click on projects in header
+2025-06-16 19:00:27 INFO  TC002_ProjectTagsDDT:214 - Step 5: Click on add new project btn
+2025-06-16 19:00:28 INFO  TC002_ProjectTagsDDT:217 - Step 6: Set Result in excel file
+2025-06-16 19:00:38 INFO  TC002_ProjectTagsDDT:219 - Step 7: Click on logout
+2025-06-16 19:00:38 INFO  TC002_ProjectTagsDDT:204 - TC003.3: Validate Manage Project Tag Permission on Project Form Page
+2025-06-16 19:00:38 INFO  TC002_ProjectTagsDDT:206 - Step 1: Enter user name
+2025-06-16 19:00:38 INFO  TC002_ProjectTagsDDT:208 - Step 2: Enter password
+2025-06-16 19:00:38 INFO  TC002_ProjectTagsDDT:210 - Step 3: Click on login btn
+2025-06-16 19:00:39 INFO  TC002_ProjectTagsDDT:212 - Step 4: Click on projects in header
+2025-06-16 19:00:39 INFO  TC002_ProjectTagsDDT:214 - Step 5: Click on add new project btn
+2025-06-16 19:00:39 INFO  TC002_ProjectTagsDDT:217 - Step 6: Set Result in excel file
+2025-06-16 19:00:49 INFO  TC002_ProjectTagsDDT:219 - Step 7: Click on logout
+2025-06-16 19:00:50 INFO  TC002_ProjectTagsDDT:204 - TC003.3: Validate Manage Project Tag Permission on Project Form Page
+2025-06-16 19:00:50 INFO  TC002_ProjectTagsDDT:206 - Step 1: Enter user name
+2025-06-16 19:00:50 INFO  TC002_ProjectTagsDDT:208 - Step 2: Enter password
+2025-06-16 19:00:50 INFO  TC002_ProjectTagsDDT:210 - Step 3: Click on login btn
+2025-06-16 19:00:50 INFO  TC002_ProjectTagsDDT:212 - Step 4: Click on projects in header
+2025-06-16 19:00:51 INFO  TC002_ProjectTagsDDT:214 - Step 5: Click on add new project btn
+2025-06-16 19:00:51 INFO  TC002_ProjectTagsDDT:217 - Step 6: Set Result in excel file
+2025-06-16 19:01:01 INFO  TC002_ProjectTagsDDT:219 - Step 7: Click on logout
+2025-06-16 19:01:01 INFO  TC002_ProjectTagsDDT:234 - TC003.4: Validate Manage Time Tag Permission on Spent Time Form
+2025-06-16 19:01:01 INFO  TC002_ProjectTagsDDT:236 - Step 1: Enter user name
+2025-06-16 19:01:02 INFO  TC002_ProjectTagsDDT:238 - Step 2: Enter password
+2025-06-16 19:01:02 INFO  TC002_ProjectTagsDDT:240 - Step 3: Click on login btn
+2025-06-16 19:01:02 INFO  TC002_ProjectTagsDDT:242 - Step 4: Click on project in header
+2025-06-16 19:01:02 INFO  TC002_ProjectTagsDDT:244 - Step 5: Click on project name to open project
+2025-06-16 19:01:03 INFO  TC002_ProjectTagsDDT:247 - Step 6: Click on add log btn
+2025-06-16 19:01:03 INFO  TC002_ProjectTagsDDT:250 - Step 7: Set Result in excel file
+2025-06-16 19:01:03 INFO  TC002_ProjectTagsDDT:252 - Step 8: Click on logout
+2025-06-16 19:01:04 INFO  TC002_ProjectTagsDDT:234 - TC003.4: Validate Manage Time Tag Permission on Spent Time Form
+2025-06-16 19:01:04 INFO  TC002_ProjectTagsDDT:236 - Step 1: Enter user name
+2025-06-16 19:01:04 INFO  TC002_ProjectTagsDDT:238 - Step 2: Enter password
+2025-06-16 19:01:04 INFO  TC002_ProjectTagsDDT:240 - Step 3: Click on login btn
+2025-06-16 19:01:04 INFO  TC002_ProjectTagsDDT:242 - Step 4: Click on project in header
+2025-06-16 19:01:04 INFO  TC002_ProjectTagsDDT:244 - Step 5: Click on project name to open project
+2025-06-16 19:01:05 INFO  TC002_ProjectTagsDDT:247 - Step 6: Click on add log btn
+2025-06-16 19:01:05 INFO  TC002_ProjectTagsDDT:250 - Step 7: Set Result in excel file
+2025-06-16 19:01:15 INFO  TC002_ProjectTagsDDT:252 - Step 8: Click on logout
+2025-06-16 19:01:16 INFO  TC002_ProjectTagsDDT:234 - TC003.4: Validate Manage Time Tag Permission on Spent Time Form
+2025-06-16 19:01:16 INFO  TC002_ProjectTagsDDT:236 - Step 1: Enter user name
+2025-06-16 19:01:16 INFO  TC002_ProjectTagsDDT:238 - Step 2: Enter password
+2025-06-16 19:01:16 INFO  TC002_ProjectTagsDDT:240 - Step 3: Click on login btn
+2025-06-16 19:01:16 INFO  TC002_ProjectTagsDDT:242 - Step 4: Click on project in header
+2025-06-16 19:01:17 INFO  TC002_ProjectTagsDDT:244 - Step 5: Click on project name to open project
+2025-06-16 19:01:17 INFO  TC002_ProjectTagsDDT:247 - Step 6: Click on add log btn
+2025-06-16 19:01:17 INFO  TC002_ProjectTagsDDT:250 - Step 7: Set Result in excel file
+2025-06-16 19:01:28 INFO  TC002_ProjectTagsDDT:252 - Step 8: Click on logout
+2025-06-16 19:01:28 INFO  TC002_ProjectTagsDDT:234 - TC003.4: Validate Manage Time Tag Permission on Spent Time Form
+2025-06-16 19:01:28 INFO  TC002_ProjectTagsDDT:236 - Step 1: Enter user name
+2025-06-16 19:01:28 INFO  TC002_ProjectTagsDDT:238 - Step 2: Enter password
+2025-06-16 19:01:28 INFO  TC002_ProjectTagsDDT:240 - Step 3: Click on login btn
+2025-06-16 19:01:28 INFO  TC002_ProjectTagsDDT:242 - Step 4: Click on project in header
+2025-06-16 19:01:29 INFO  TC002_ProjectTagsDDT:244 - Step 5: Click on project name to open project
+2025-06-16 19:01:29 INFO  TC002_ProjectTagsDDT:247 - Step 6: Click on add log btn
+2025-06-16 19:01:29 INFO  TC002_ProjectTagsDDT:250 - Step 7: Set Result in excel file
+2025-06-16 19:01:30 INFO  TC002_ProjectTagsDDT:252 - Step 8: Click on logout
+2025-06-16 19:01:30 INFO  TC002_ProjectTagsDDT:234 - TC003.4: Validate Manage Time Tag Permission on Spent Time Form
+2025-06-16 19:01:30 INFO  TC002_ProjectTagsDDT:236 - Step 1: Enter user name
+2025-06-16 19:01:30 INFO  TC002_ProjectTagsDDT:238 - Step 2: Enter password
+2025-06-16 19:01:30 INFO  TC002_ProjectTagsDDT:240 - Step 3: Click on login btn
+2025-06-16 19:01:30 INFO  TC002_ProjectTagsDDT:242 - Step 4: Click on project in header
+2025-06-16 19:01:31 INFO  TC002_ProjectTagsDDT:244 - Step 5: Click on project name to open project
+2025-06-16 19:01:31 INFO  TC002_ProjectTagsDDT:247 - Step 6: Click on add log btn
+2025-06-16 19:01:32 INFO  TC002_ProjectTagsDDT:250 - Step 7: Set Result in excel file
+2025-06-16 19:01:42 INFO  TC002_ProjectTagsDDT:252 - Step 8: Click on logout
+2025-06-16 19:01:42 INFO  TC002_ProjectTagsDDT:24 - Pre Condition: Login as admin
+2025-06-16 19:01:42 INFO  TC002_ProjectTagsDDT:26 - Pre 1: Enter as admin user
+2025-06-16 19:01:42 INFO  TC002_ProjectTagsDDT:28 - Pre 2: Enter user password
+2025-06-16 19:01:42 INFO  TC002_ProjectTagsDDT:30 - Pre 3: Click on Login btn
+2025-06-16 19:01:42 INFO  TC002_ProjectTagsDDT:43 - TC004.1: Verify that create from project from
+2025-06-16 19:01:42 INFO  TC002_ProjectTagsDDT:45 - Step 1: Click on projects in header
+2025-06-16 19:01:43 INFO  TC002_ProjectTagsDDT:47 - Step 2: Check project is exist or not
+2025-06-16 19:01:43 INFO  TC002_ProjectTagsDDT:49 - Step 3: Click on add new project btn
+2025-06-16 19:01:43 INFO  TC002_ProjectTagsDDT:51 - Step 4: Enter project name
+2025-06-16 19:01:43 INFO  TC002_ProjectTagsDDT:53 - Step 5: Click on projects in header
+2025-06-16 19:01:44 INFO  TC002_ProjectTagsDDT:58 - Step 6: Click on create btn
+2025-06-16 19:01:44 INFO  TC002_ProjectTagsDDT:65 - Pass: TC004.1: Verify that create from project from - successfully excuted
+2025-06-16 19:01:44 INFO  TC002_ProjectTagsDDT:81 - TC004.2: Verify that created tag in project form avilable inside project tab of tag configuration
+2025-06-16 19:01:44 INFO  TC002_ProjectTagsDDT:83 - Step 1: Click on Administrator in header
+2025-06-16 19:01:44 INFO  TC002_ProjectTagsDDT:85 - Step 2: Click on Plugins
+2025-06-16 19:01:45 INFO  TC002_ProjectTagsDDT:87 - Step 3: Click on configure of tag plugin
+2025-06-16 19:01:45 INFO  TC002_ProjectTagsDDT:89 - Step 4: Click on project tab
+2025-06-16 19:01:45 INFO  TC002_ProjectTagsDDT:93 - Pass: TC004.2: Verify that created tag in project form avilable inside project tab of tag configuration - Successfully excuted
+2025-06-16 19:01:55 INFO  TC002_ProjectTagsDDT:106 - TC004.3: Verify that admin can update project tag name
+2025-06-16 19:01:55 INFO  TC002_ProjectTagsDDT:108 - Step 1: Click on project tab
+2025-06-16 19:01:56 INFO  TC002_ProjectTagsDDT:110 - Step 2: Click on page number 1 if not on first page
+2025-06-16 19:02:06 INFO  TC002_ProjectTagsDDT:112 - Step 3: Click on Edit icon of A Project Tag
+2025-06-16 19:02:06 INFO  TC002_ProjectTagsDDT:114 - Step 4: Clear and Enter Updated Tag
+2025-06-16 19:02:06 INFO  TC002_ProjectTagsDDT:116 - Step 5: Click on Save Btn
+2025-06-16 19:02:06 INFO  TC002_ProjectTagsDDT:119 - Pass: TC004.3: Verify that admin can update project tag name - Successfully Executed
+2025-06-16 19:02:06 INFO  TC002_ProjectTagsDDT:131 - TC004.4: Verify updated tag visible inside project's setting
+2025-06-16 19:02:06 INFO  TC002_ProjectTagsDDT:133 - Step 1: Click on projects in header
+2025-06-16 19:02:07 INFO  TC002_ProjectTagsDDT:135 - Step 2: Click on project name
+2025-06-16 19:02:07 INFO  TC002_ProjectTagsDDT:137 - Step 3: Click on Project' Setting in submenu
+2025-06-16 19:02:07 INFO  TC002_ProjectTagsDDT:141 - Pass: TC004.4: Verify updated tag visible inside project's setting - su
+2025-06-16 19:02:07 INFO  TC002_ProjectTagsDDT:151 - TC004.5: Verify user can remove tag from project
+2025-06-16 19:02:07 INFO  TC002_ProjectTagsDDT:153 - Step 1: Click on Cross icon of tags to remove tag
+2025-06-16 19:02:08 INFO  TC002_ProjectTagsDDT:157 - Step 2: Click on save btn
+2025-06-16 19:02:08 INFO  TC002_ProjectTagsDDT:161 - Pass: TC004.5: Verify user can remove tag from project - Successfully executed
+2025-06-16 19:02:08 INFO  TC002_ProjectTagsDDT:175 - TC004.6: Verify admin user can delete project tag from tag configuration
+2025-06-16 19:02:08 INFO  TC002_ProjectTagsDDT:177 - Step 1: Click on Administrator
+2025-06-16 19:02:09 INFO  TC002_ProjectTagsDDT:179 - Step 2: Click on Plugins
+2025-06-16 19:02:09 INFO  TC002_ProjectTagsDDT:181 - Step 3: Click on tag plugin's configure lnk
+2025-06-16 19:02:09 INFO  TC002_ProjectTagsDDT:183 - Step 4: Click on Project tab
+2025-06-16 19:02:09 INFO  TC002_ProjectTagsDDT:185 - Step 5: Click on Delete btn of project tag
+2025-06-16 19:02:09 INFO  TC002_ProjectTagsDDT:187 - Step 6: Click on Confirm btn of delete confirmation popup
+2025-06-16 19:02:10 INFO  TC002_ProjectTagsDDT:190 - Pass: TC004.6: Verify admin user can delete project tag from tag configuration - Successfully Executed
+2025-06-16 19:02:10 INFO  TC002_ProjectTagsDDT:202 - TC004.7: Verify Delete tag not visible inside project setting
+2025-06-16 19:02:10 INFO  TC002_ProjectTagsDDT:204 - Step 1: Click on projects in header
+2025-06-16 19:02:10 INFO  TC002_ProjectTagsDDT:206 - Step 2: Click on project name
+2025-06-16 19:02:10 INFO  TC002_ProjectTagsDDT:208 - Step 3: Click on Project' Setting in submenu
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:211 - Pass: TC004.7: Verify Delete tag not visible inside project setting - Successfully Executed
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:222 - TC004.8: Verify Delete tag not visible in tag column
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:224 - Step 1: Click on Projects in header
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:226 - Step 2: Click on expand button in filter
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:228 - Step 3: Click on radio button of list
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:230 - Step 4: Select tag column from available dropdown
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:232 - Step 5: Click on add column '->' btn
+2025-06-16 19:02:21 INFO  TC002_ProjectTagsDDT:234 - Step 6: Click on Apply btn
+2025-06-16 19:02:32 INFO  TC002_ProjectTagsDDT:237 - Pass: TC004.8: Verify Delete tag not visible inside project setting - Successfully executed
+2025-06-16 19:02:32 INFO  TC002_ProjectTagsDDT:248 - TC004.9: Verify deleted tag not visible inside the tag dropdown
+2025-06-16 19:02:32 INFO  TC002_ProjectTagsDDT:250 - Step 1: Click on Projects in header
+2025-06-16 19:02:32 INFO  TC002_ProjectTagsDDT:252 - Step 2: Select Tag filter from add fiter dropdown
+2025-06-16 19:02:32 INFO  TC002_ProjectTagsDDT:255 - Pass: TC004.9: Verify deleted tag not visible inside the tag dropdown - Successfully Executed
+2025-06-16 19:02:34 INFO  TC002_ProjectTagsDDT:27 - Starting: login as Admin And Create Dummy Project
+2025-06-16 19:02:35 INFO  TC002_ProjectTagsDDT:35 - Creating dummy project: Test Project For Issue Tag Creating Tag
+2025-06-16 19:02:36 INFO  TC002_ProjectTagsDDT:54 - TC005.1: Verify that user can create tag on issue form
+2025-06-16 19:02:36 INFO  TC002_ProjectTagsDDT:56 - Step 1: Navigate to Issues module
+2025-06-16 19:02:36 INFO  TC002_ProjectTagsDDT:58 - Step 2: Click on New Issue button
+2025-06-16 19:02:37 INFO  TC002_ProjectTagsDDT:60 - Step 3: Fill in Subject and Add Tags
+2025-06-16 19:02:37 INFO  TC002_ProjectTagsDDT:66 - Step 4: Verify that tags appear in the Tag Field
+2025-06-16 19:02:37 INFO  TC002_ProjectTagsDDT:68 - Step 5: Click Create and verify issue detail page tags
+2025-06-16 19:02:38 INFO  TC002_ProjectTagsDDT:72 - Pass: TC005.1: Verify that user can create tag on issue form - successfully executed
+2025-06-16 19:02:38 INFO  TC002_ProjectTagsDDT:82 - TC005.2: Verify that user can create tag on Issue detail page
+2025-06-16 19:02:38 INFO  TC002_ProjectTagsDDT:84 - Step 1: On Issue detail page click on add tag button
+2025-06-16 19:02:38 INFO  TC002_ProjectTagsDDT:86 - Step 2: Create tags
+2025-06-16 19:02:39 INFO  TC002_ProjectTagsDDT:91 - Step 3: Click on Save Btn of Tag
+2025-06-16 19:02:42 INFO  TC002_ProjectTagsDDT:95 - TC005.2: Verify that user can create tag on Issue detail page - successfully executed
+2025-06-16 19:02:42 INFO  TC002_ProjectTagsDDT:108 - TC005.3: Verify that created issue tag visible on issue tab of tag configuration
+2025-06-16 19:02:42 INFO  TC002_ProjectTagsDDT:110 - Step 1: Click on Administrator in header
+2025-06-16 19:02:42 INFO  TC002_ProjectTagsDDT:112 - Step 2: Click on plugins
+2025-06-16 19:02:43 INFO  TC002_ProjectTagsDDT:114 - Step 3: Click on cofigure of tag plugin
+2025-06-16 19:02:43 INFO  TC002_ProjectTagsDDT:116 - Step 4: Click on Issue Tab
+2025-06-16 19:02:43 INFO  TC002_ProjectTagsDDT:126 - Pass: TC005.3: Verify that created issue tag visible on issue tab of tag configuration - successfully executed
+2025-06-16 19:02:53 INFO  TC002_ProjectTagsDDT:139 - TC005.4: Verify that admin can update Issue Tag name
+2025-06-16 19:02:53 INFO  TC002_ProjectTagsDDT:141 - Step 1: Click on edit icon of issue tag
+2025-06-16 19:02:54 INFO  TC002_ProjectTagsDDT:143 - Step 2: Update name of issue tag
+2025-06-16 19:02:54 INFO  TC002_ProjectTagsDDT:145 - Step 3: Click on Save Button
+2025-06-16 19:02:54 INFO  TC002_ProjectTagsDDT:148 - Pass: TC005.4: Verify that admin can update Issue Tag name - successfully executed
+2025-06-16 19:02:54 INFO  TC002_ProjectTagsDDT:158 - TC005.5: Verify updated tag name is reflected on issue detail page.
+2025-06-16 19:02:54 INFO  TC002_ProjectTagsDDT:160 - Step 1: Open Issue link on broser
+2025-06-16 19:02:55 INFO  TC002_ProjectTagsDDT:164 - Pass: TC005.5: Verify updated tag name is reflected on issue detail page.- successfully executed
+2025-06-16 19:02:55 INFO  TC002_ProjectTagsDDT:174 - TC005.6: Verify user can remove tag from issue page
+2025-06-16 19:02:55 INFO  TC002_ProjectTagsDDT:176 - Step 1: Open Issue link on broser
+2025-06-16 19:02:55 INFO  TC002_ProjectTagsDDT:178 - Step 2: Click on add tag btn
+2025-06-16 19:02:55 INFO  TC002_ProjectTagsDDT:180 - Step 3: Click on cross icon to remove tags
+2025-06-16 19:02:56 INFO  TC002_ProjectTagsDDT:185 - Step 4: Click on save btn of tag
+2025-06-16 19:03:00 INFO  TC002_ProjectTagsDDT:189 - Pass: TC005.6: Verify user can remove tag from issue page - successfully executed
+2025-06-16 19:03:00 INFO  TC002_ProjectTagsDDT:204 - TC005.7: Verify admin can delete tag from tag configuration
+2025-06-16 19:03:00 INFO  TC002_ProjectTagsDDT:206 - Step 1: Click on Administrator in header
+2025-06-16 19:03:00 INFO  TC002_ProjectTagsDDT:208 - Step 2: Click on plugins
+2025-06-16 19:03:00 INFO  TC002_ProjectTagsDDT:210 - Step 3: Click on configure of tag plugin
+2025-06-16 19:03:00 INFO  TC002_ProjectTagsDDT:212 - Step 4: Click on Issue tab
+2025-06-16 19:03:01 INFO  TC002_ProjectTagsDDT:214 - Step 5: Click on Delete Btn of issue tag
+2025-06-16 19:03:01 INFO  TC002_ProjectTagsDDT:216 - Step 6: Click on Confirm Btn of Delete Popup
+2025-06-16 19:03:01 INFO  TC002_ProjectTagsDDT:219 - Pass: TC005.7: Verify admin can delete tag from tag configuration - successfully executed
+2025-06-16 19:03:01 INFO  TC002_ProjectTagsDDT:229 - TC005.8: Verify deleted tag not visible on issue pages
+2025-06-16 19:03:01 INFO  TC002_ProjectTagsDDT:231 - Step 1: Open Issue link on broser
+2025-06-16 19:03:02 INFO  TC002_ProjectTagsDDT:234 - Pass: TC005.8: Verify deleted tag not visible on issue pages - successfully executed
+2025-06-16 19:03:02 INFO  TC002_ProjectTagsDDT:246 - TC005.9: Verify deleted tag not available on tag dropdown
+2025-06-16 19:03:02 INFO  TC002_ProjectTagsDDT:248 - Step 1: Open Issues in header
+2025-06-16 19:03:02 INFO  TC002_ProjectTagsDDT:250 - Step 2: Add Tag Filter
+2025-06-16 19:03:02 INFO  TC002_ProjectTagsDDT:253 - Pass: TC005.9: Verify deleted tag not available on tag dropdwon - successfully executed
+2025-06-16 19:03:04 INFO  TC002_ProjectTagsDDT:20 - Starting: login as Admin And Create Dummy Project
+2025-06-16 19:03:05 INFO  TC002_ProjectTagsDDT:32 - Creating dummy project: Test Project For Time Tag Creating Tag
+2025-06-16 19:03:06 INFO  TC002_ProjectTagsDDT:50 - TC006.1: Verify that user can create tag on spent time form
+2025-06-16 19:03:06 INFO  TC002_ProjectTagsDDT:52 - Step 1: Click on Spent time Module
+2025-06-16 19:03:06 INFO  TC002_ProjectTagsDDT:54 - Step 2: Click on add log time btn
+2025-06-16 19:03:07 INFO  TC002_ProjectTagsDDT:56 - Step 3: Fill details
+2025-06-16 19:03:07 INFO  TC002_ProjectTagsDDT:60 - Step 4: Add Tags
+2025-06-16 19:03:11 INFO  TC002_ProjectTagsDDT:68 - Pass: TC006.1: Verify that user can create tag on spent time form - 
+2025-06-16 19:03:11 INFO  TC002_ProjectTagsDDT:78 - TC006.2: Verify that created tags available on tags column in spent time table
+2025-06-16 19:03:11 INFO  TC002_ProjectTagsDDT:80 - Step 1: Click on expand btn
+2025-06-16 19:03:11 INFO  TC002_ProjectTagsDDT:82 - Step 2: Select tag column from available column
+2025-06-16 19:03:12 INFO  TC002_ProjectTagsDDT:84 - Step 3: Click on add column btn
+2025-06-16 19:03:12 INFO  TC002_ProjectTagsDDT:86 - Step 4: Click on apply btn
+2025-06-16 19:03:12 INFO  TC002_ProjectTagsDDT:90 - Pass: TC006.2: Verify that created tags available on tags column in spent time table - successfully executed
+2025-06-16 19:03:12 INFO  TC002_ProjectTagsDDT:104 - TC006.3: Verify that created tags available on time tab of tag configuration page
+2025-06-16 19:03:12 INFO  TC002_ProjectTagsDDT:106 - Step 1: Click on Administrator module
+2025-06-16 19:03:12 INFO  TC002_ProjectTagsDDT:108 - Step 2: Click on plugins
+2025-06-16 19:03:13 INFO  TC002_ProjectTagsDDT:110 - Step 3: Click on configure of tag plugin
+2025-06-16 19:03:13 INFO  TC002_ProjectTagsDDT:112 - Step 4: Click on Time Entry Tab
+2025-06-16 19:03:13 INFO  TC002_ProjectTagsDDT:118 - Pass: TC006.3: Verify that created tags available on time tab of tag configuration page - successfully executed
+2025-06-16 19:03:23 INFO  TC002_ProjectTagsDDT:131 - TC006.4: Verify that admin user can update time tag
+2025-06-16 19:03:23 INFO  TC002_ProjectTagsDDT:133 - Step 1: Click on edit icon of time tag
+2025-06-16 19:03:23 INFO  TC002_ProjectTagsDDT:135 - Step 2: Set updated tag name
+2025-06-16 19:03:24 INFO  TC002_ProjectTagsDDT:137 - Step 3: Click on save btn
+2025-06-16 19:03:24 INFO  TC002_ProjectTagsDDT:140 - Pass: TC006.4: Verify that admin user can update time tag - successfully executed
+2025-06-16 19:03:24 INFO  TC002_ProjectTagsDDT:150 - TC006.5: Verify that admin can delete time tag
+2025-06-16 19:03:24 INFO  TC002_ProjectTagsDDT:152 - Step 1: Click On Time Entery Tab
+2025-06-16 19:03:24 INFO  TC002_ProjectTagsDDT:154 - Step 2: Click On Delete btn of tag
+2025-06-16 19:03:24 INFO  TC002_ProjectTagsDDT:156 - Step 3: Click On Confirm btn
+2025-06-16 19:03:27 INFO  TC002_ProjectTagsDDT:160 - Pass: TC006.5: Verify that admin can delete time tag - successfully executted
+2025-06-16 19:03:27 INFO  TC002_ProjectTagsDDT:170 - TC006.6: Verify delted tag not present on time entry tab
+2025-06-16 19:03:28 INFO  TC002_ProjectTagsDDT:173 - Pass: TC006.6: Verify delted tag not present on time entry tab - successfully executed
+2025-06-16 19:03:28 INFO  TC002_ProjectTagsDDT:185 - TC006.7: Verify delted tag not present on tag filter
+2025-06-16 19:03:28 INFO  TC002_ProjectTagsDDT:187 - Step 1: Click on project module
+2025-06-16 19:03:28 INFO  TC002_ProjectTagsDDT:189 - Step 2: Click on Spent Time module
+2025-06-16 19:03:28 INFO  TC002_ProjectTagsDDT:191 - Step 2: Add tag filter
+2025-06-16 19:03:29 INFO  TC002_ProjectTagsDDT:194 - Pass: TC006.7: Verify delted tag not present on tag filter - successfully executed
+2025-06-16 19:03:31 INFO  TC002_ProjectTagsDDT:25 - Starting: login as Admin And Create Dummy Project and create issue with tags
+2025-06-16 19:03:59 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:03:59 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:00 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:00 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:00 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:01 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:01 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:01 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:01 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:01 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:01 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:02 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:02 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:02 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:02 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:02 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:02 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:03 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:03 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:03 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:03 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:03 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:04 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:04 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:04 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:04 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:04 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:04 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:05 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:05 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:05 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:05 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:06 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:06 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:06 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:06 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:06 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:06 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:07 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:07 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:07 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:08 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:08 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:08 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:08 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:08 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:08 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:09 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:09 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:09 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:09 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:09 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:09 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:10 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed
+2025-06-16 19:04:10 INFO  TC002_ProjectTagsDDT:82 - TC007: Verify issue filteration on the basis of tag
+2025-06-16 19:04:10 INFO  TC002_ProjectTagsDDT:84 - Step 1: Select Tags filter
+2025-06-16 19:04:10 INFO  TC002_ProjectTagsDDT:86 - Step 2: Select tag from tags dropdown
+2025-06-16 19:04:10 INFO  TC002_ProjectTagsDDT:88 - Step 3: Click on Apply btn
+2025-06-16 19:04:11 INFO  TC002_ProjectTagsDDT:91 - Step 4: set actutal output
+2025-06-16 19:04:11 INFO  TC002_ProjectTagsDDT:94 - Pass: TC007: Verify issue filteration on the basis of tag - successfully executed

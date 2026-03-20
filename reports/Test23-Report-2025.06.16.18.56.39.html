@@ -1,0 +1,4280 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>Tag Plugin Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report dark">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Tag Plugin Functional Testing</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Jun 16, 2025 06:56:40 PM</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('category-view')">
+<a id="nav-category" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-tag"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-tag"></i></a>
+<ul id="tag-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" href="#">DataDriven</a><a class="dropdown-item" href="#">Sanity</a><a class="dropdown-item" href="#">Regression</a><a class="dropdown-item" href="#">Master</a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="pass" test-id="1"
+          author=""
+          tag="Sanity Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</p>
+            <p class="text-sm">
+              <span>6:56:42 PM</span> / <span>00:00:00:017</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</h5>
+<span class='badge badge-success'>06.16.2025 6:56:42 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:56:42 PM</span>
+<span class='badge badge-default'>00:00:00:017</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Sanity</span>
+<span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:56:42 PM</td>
+        <td>
+          verifyNameAndDescriptionofTagPlugin got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</p>
+            <p class="text-sm">
+              <span>6:56:50 PM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</h5>
+<span class='badge badge-success'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:56:50 PM</td>
+        <td>
+          verifyLinksOfTagPlugin got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</p>
+            <p class="text-sm">
+              <span>6:56:50 PM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</h5>
+<span class='badge badge-success'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:56:50 PM</td>
+        <td>
+          verifyVersionOfTagPlugin got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</p>
+            <p class="text-sm">
+              <span>6:56:50 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</h5>
+<span class='badge badge-success'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:56:50 PM</td>
+        <td>
+          verifyConifureBtnIsPresent got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</p>
+            <p class="text-sm">
+              <span>6:56:50 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</h5>
+<span class='badge badge-success'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:56:50 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:56:50 PM</td>
+        <td>
+          verifyConfigurationTabsOfTagPlugin got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:14 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:14 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:14 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:14 PM</td>
+        <td>
+          createProjectsWithTags got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:16 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:16 PM</td>
+        <td>
+          verifyThatCreatedTagDisplayOnProjectListPage got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:16 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:16 PM</td>
+        <td>
+          verifyThatCreatedTagDisplayOnProjectListPage got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:16 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:16 PM</td>
+        <td>
+          verifyThatCreatedTagDisplayOnProjectListPage got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:16 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:16 PM</td>
+        <td>
+          verifyThatCreatedTagDisplayOnProjectListPage got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:16 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:16 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:16 PM</td>
+        <td>
+          verifyThatCreatedTagDisplayOnProjectListPage got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:18 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:18 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:18 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:18 PM</td>
+        <td>
+          verifyProjectsFilterOnTheBasisOfTags got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:19 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:19 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:19 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:19 PM</td>
+        <td>
+          verifyProjectsFilterOnTheBasisOfTags got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:21 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:21 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:21 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:57:21 PM</td>
+        <td>
+          verifyProjectsFilterOnTheBasisOfTags got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="15"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:57:42 PM</span> / <span>00:00:00:205</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:57:42 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:57:43 PM</span>
+<span class='badge badge-default'>00:00:00:205</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='C:\Users\Sourabh Singh\IdeaProjects\TagPluginV001\screenshots\verifyProjectsFilterOnTheBasisOfTags_20250616065742.png' src="C:\Users\Sourabh Singh\IdeaProjects\TagPluginV001\screenshots\verifyProjectsFilterOnTheBasisOfTags_20250616065742.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:57:42 PM</td>
+        <td>
+          verifyProjectsFilterOnTheBasisOfTags got failed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:57:42 PM</td>
+        <td>
+          Sets differ: expected [Forge Notification Plugin] but got [Daisy Theme Bug Fixing, Forge Notification Plugin]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="fail" test-id="16"
+          author=""
+          tag="DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:58:04 PM</span> / <span>00:00:00:241</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:58:04 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:58:05 PM</span>
+<span class='badge badge-default'>00:00:00:241</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div>    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='C:\Users\Sourabh Singh\IdeaProjects\TagPluginV001\screenshots\verifyProjectsFilterOnTheBasisOfTags_20250616065804.png' src="C:\Users\Sourabh Singh\IdeaProjects\TagPluginV001\screenshots\verifyProjectsFilterOnTheBasisOfTags_20250616065804.png">
+  
+    
+
+    </div></div>
+<div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>6:58:04 PM</td>
+        <td>
+          verifyProjectsFilterOnTheBasisOfTags got failed
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>6:58:04 PM</td>
+        <td>
+          Sets differ: expected [Redmineflux Mention Plugin] but got [Redmineflux Checklist Plugin, Redmineflux Mention Plugin, Daisy Theme Bug Fixing, Forge Notification Plugin]
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="17"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:58:06 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:58:06 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:58:06 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:58:06 PM</td>
+        <td>
+          testCreatedTagsVisibilityInPluginConfiguration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:59:05 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:59:05 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:59:05 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:59:05 PM</td>
+        <td>
+          validateManageIssueTagPermissionForIssueCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:59:17 PM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:59:17 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:59:17 PM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:59:17 PM</td>
+        <td>
+          validateManageIssueTagPermissionForIssueCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:59:20 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:59:20 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:59:20 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:59:20 PM</td>
+        <td>
+          validateManageIssueTagPermissionForIssueCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:59:32 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:59:32 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:59:32 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:59:32 PM</td>
+        <td>
+          validateManageIssueTagPermissionForIssueCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="22"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>6:59:44 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 6:59:44 PM</span>
+<span class='badge badge-danger'>06.16.2025 6:59:44 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>6:59:44 PM</td>
+        <td>
+          validateManageIssueTagPermissionForIssueCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="23"
+          author=""
+          tag="Regression"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:00:23 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:00:23 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:00:23 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:00:23 PM</td>
+        <td>
+          validateManageIssueTagPermissionForIssueDetail got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="24"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:00:25 PM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:00:25 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:00:25 PM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:00:25 PM</td>
+        <td>
+          validateManageProjectTagPermissionForProjectCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="25"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:00:26 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:00:26 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:00:26 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:00:26 PM</td>
+        <td>
+          validateManageProjectTagPermissionForProjectCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="26"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:00:38 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:00:38 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:00:38 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:00:38 PM</td>
+        <td>
+          validateManageProjectTagPermissionForProjectCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="27"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:00:50 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:00:50 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:00:50 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:00:50 PM</td>
+        <td>
+          validateManageProjectTagPermissionForProjectCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="28"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:01:01 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:01:01 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:01 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:01 PM</td>
+        <td>
+          validateManageProjectTagPermissionForProjectCreationFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="29"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:01:04 PM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:01:04 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:04 PM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:04 PM</td>
+        <td>
+          validateManageTimeTagPermissionForLogTimeFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="30"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:01:16 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:01:16 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:16 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=30</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:16 PM</td>
+        <td>
+          validateManageTimeTagPermissionForLogTimeFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="31"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:01:28 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:01:28 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:28 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=31</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:28 PM</td>
+        <td>
+          validateManageTimeTagPermissionForLogTimeFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="32"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:01:30 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:01:30 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:30 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=32</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:30 PM</td>
+        <td>
+          validateManageTimeTagPermissionForLogTimeFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="33"
+          author=""
+          tag="Regression DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</p>
+            <p class="text-sm">
+              <span>7:01:42 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</h5>
+<span class='badge badge-success'>06.16.2025 7:01:42 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:42 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=33</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:42 PM</td>
+        <td>
+          validateManageTimeTagPermissionForLogTimeFormDDT got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="34"
+          author=""
+          tag="Sanity Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:01:44 PM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:01:44 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:44 PM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=34</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Sanity</span>
+<span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:44 PM</td>
+        <td>
+          createTagsWhileCreatingProject got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="35"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:01:55 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:01:55 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:01:55 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=35</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:01:55 PM</td>
+        <td>
+          readCreatedTagInProjectTabOfTagConfiguration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="36"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:02:06 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:06 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:06 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=36</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:06 PM</td>
+        <td>
+          updateProjectTagNameOnAdministration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="37"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:02:07 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:07 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:07 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=37</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:07 PM</td>
+        <td>
+          checkUpdatedProjectTagInsideProjectForm got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="38"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:02:08 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:08 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:08 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=38</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:08 PM</td>
+        <td>
+          removeTagFromProjectFrom got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="39"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:02:10 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:10 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:10 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=39</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:10 PM</td>
+        <td>
+          deleteProjectTagFromTagConfiguration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="40"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:02:21 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:21 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:21 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=40</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:21 PM</td>
+        <td>
+          deletedTagNotVisibleInProjectSetting got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="41"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:02:32 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:32 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:32 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=41</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:32 PM</td>
+        <td>
+          deletedTagNotVisibleInProjectTagColumnInListView got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="42"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</p>
+            <p class="text-sm">
+              <span>7:02:32 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC004_VerifyCRUDOperationsOnProjectTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:32 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:32 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=42</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:32 PM</td>
+        <td>
+          deletedTagNotPresentInFilterTagDropdown got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="43"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:02:38 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:38 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:38 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=43</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:38 PM</td>
+        <td>
+          createIssueTagOnIssueForm got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="44"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:02:42 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:42 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:42 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=44</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:42 PM</td>
+        <td>
+          createIssueTagOnIssueDetailPage got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="45"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:02:53 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:53 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:53 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=45</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:53 PM</td>
+        <td>
+          readCreatedIssueTagOnTagConfigurations got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="46"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:02:54 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:54 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:54 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=46</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:54 PM</td>
+        <td>
+          updateIssueTagNameOnAdministration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="47"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:02:55 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:02:55 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:02:55 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=47</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:02:55 PM</td>
+        <td>
+          checkUpdatedIssueTagOnIssueDetail got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="48"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:03:00 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:00 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:00 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=48</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:00 PM</td>
+        <td>
+          removeTagFromIssue got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="49"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:03:01 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:01 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:01 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=49</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:01 PM</td>
+        <td>
+          deleteIssueTagFromTagConfiguration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="50"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:03:02 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:02 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:02 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=50</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:02 PM</td>
+        <td>
+          deletedTagNotVisibleOnIssue got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="51"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</p>
+            <p class="text-sm">
+              <span>7:03:02 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC005_VerifyCRUDOperationsOnIssueTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:02 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:02 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=51</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:02 PM</td>
+        <td>
+          deletedTagNotPresentInFilterTagDropdown got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="52"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</p>
+            <p class="text-sm">
+              <span>7:03:11 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:11 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:11 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=52</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:11 PM</td>
+        <td>
+          createTimeTagOnSpentTimeForm got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="53"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</p>
+            <p class="text-sm">
+              <span>7:03:12 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:12 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:12 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=53</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:12 PM</td>
+        <td>
+          readTagFromLatestTimeEntryFromTagColumn got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="54"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</p>
+            <p class="text-sm">
+              <span>7:03:23 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:23 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:23 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=54</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:23 PM</td>
+        <td>
+          readCreatedTimeTagOnTagConfigurations got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="55"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</p>
+            <p class="text-sm">
+              <span>7:03:24 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:24 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:24 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=55</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:24 PM</td>
+        <td>
+          updateTimeTagNameOnAdministration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="56"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</p>
+            <p class="text-sm">
+              <span>7:03:27 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:27 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:27 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=56</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:27 PM</td>
+        <td>
+          deleteTimeTagFromTagConfiguration got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="57"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</p>
+            <p class="text-sm">
+              <span>7:03:28 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:28 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:28 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=57</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:28 PM</td>
+        <td>
+          verifyDeletedAndPreviousTagNotVisibleOnTimeEntryTab got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="58"
+          author=""
+          tag="Regression Master"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</p>
+            <p class="text-sm">
+              <span>7:03:29 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC006_VerifyCRUDOperationsOnTimeTags</h5>
+<span class='badge badge-success'>06.16.2025 7:03:29 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:03:29 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=58</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:03:29 PM</td>
+        <td>
+          deletedTagNotPresentInFilterTagDropdown got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="59"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:01 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:01 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:01 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=59</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:01 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="60"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:02 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:02 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:02 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=60</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:02 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="61"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:03 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:03 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:03 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=61</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:03 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="62"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:04 PM</span> / <span>00:00:00:001</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:04 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:04 PM</span>
+<span class='badge badge-default'>00:00:00:001</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=62</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:04 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="63"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:05 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:05 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:05 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=63</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:05 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="64"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:06 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:06 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:06 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=64</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:06 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="65"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:08 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:08 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:08 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=65</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:08 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="66"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:09 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:09 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:09 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=66</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:09 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="67"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:10 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:10 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:10 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=67</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:10 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="68"
+          author=""
+          tag="Regression Master DataDriven"
+          device="">
+          <div class="test-detail">
+            <p class="name">testClasses.TC007_VerifyIssueFilteringByTags</p>
+            <p class="text-sm">
+              <span>7:04:11 PM</span> / <span>00:00:00:000</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">testClasses.TC007_VerifyIssueFilteringByTags</h5>
+<span class='badge badge-success'>06.16.2025 7:04:11 PM</span>
+<span class='badge badge-danger'>06.16.2025 7:04:11 PM</span>
+<span class='badge badge-default'>00:00:00:000</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=68</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+<div class="m-t-15"><span class="badge badge-pill badge-default">Regression</span>
+<span class="badge badge-pill badge-default">Master</span>
+<span class="badge badge-pill badge-default">DataDriven</span></div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>7:04:11 PM</td>
+        <td>
+          filterIssueOnTheBasisOfTag got successfully executed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view category-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Category</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">4</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>33</span>
+<span class='badge log badge-danger'>2</span>
+</span>
+<p class="name">DataDriven</p>
+<p class="duration text-sm">35 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>DataDriven</h4>
+<span status="pass" class='badge log pass-bg'>33 passed</span>
+<span status="fail" class='badge log badge-danger'>2 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:16 PM</td>
+<td>
+<a href="#" class="linked" test-id='7' id='7'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:16 PM</td>
+<td>
+<a href="#" class="linked" test-id='8' id='8'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:16 PM</td>
+<td>
+<a href="#" class="linked" test-id='9' id='9'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:16 PM</td>
+<td>
+<a href="#" class="linked" test-id='10' id='10'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:16 PM</td>
+<td>
+<a href="#" class="linked" test-id='11' id='11'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:18 PM</td>
+<td>
+<a href="#" class="linked" test-id='12' id='12'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:19 PM</td>
+<td>
+<a href="#" class="linked" test-id='13' id='13'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:21 PM</td>
+<td>
+<a href="#" class="linked" test-id='14' id='14'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:57:42 PM</td>
+<td>
+<a href="#" class="linked" test-id='15' id='15'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>18:58:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='16' id='16'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:17 PM</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:20 PM</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:32 PM</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:44 PM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:25 PM</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:26 PM</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:38 PM</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:01 PM</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:16 PM</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:28 PM</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:30 PM</td>
+<td>
+<a href="#" class="linked" test-id='32' id='32'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:42 PM</td>
+<td>
+<a href="#" class="linked" test-id='33' id='33'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:01 PM</td>
+<td>
+<a href="#" class="linked" test-id='59' id='59'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='60' id='60'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:03 PM</td>
+<td>
+<a href="#" class="linked" test-id='61' id='61'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='62' id='62'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='63' id='63'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='64' id='64'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:08 PM</td>
+<td>
+<a href="#" class="linked" test-id='65' id='65'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:09 PM</td>
+<td>
+<a href="#" class="linked" test-id='66' id='66'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:10 PM</td>
+<td>
+<a href="#" class="linked" test-id='67' id='67'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:11 PM</td>
+<td>
+<a href="#" class="linked" test-id='68' id='68'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>2</span>
+</span>
+<p class="name">Sanity</p>
+<p class="duration text-sm">2 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Sanity</h4>
+<span status="pass" class='badge log pass-bg'>2 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:42 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:44 PM</td>
+<td>
+<a href="#" class="linked" test-id='34' id='34'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>55</span>
+</span>
+<p class="name">Regression</p>
+<p class="duration text-sm">55 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Regression</h4>
+<span status="pass" class='badge log pass-bg'>55 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:42 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:14 PM</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:58:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='18' id='18'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:17 PM</td>
+<td>
+<a href="#" class="linked" test-id='19' id='19'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:20 PM</td>
+<td>
+<a href="#" class="linked" test-id='20' id='20'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:32 PM</td>
+<td>
+<a href="#" class="linked" test-id='21' id='21'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:59:44 PM</td>
+<td>
+<a href="#" class="linked" test-id='22' id='22'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:23 PM</td>
+<td>
+<a href="#" class="linked" test-id='23' id='23'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:25 PM</td>
+<td>
+<a href="#" class="linked" test-id='24' id='24'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:26 PM</td>
+<td>
+<a href="#" class="linked" test-id='25' id='25'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:38 PM</td>
+<td>
+<a href="#" class="linked" test-id='26' id='26'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:00:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='27' id='27'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:01 PM</td>
+<td>
+<a href="#" class="linked" test-id='28' id='28'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='29' id='29'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:16 PM</td>
+<td>
+<a href="#" class="linked" test-id='30' id='30'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:28 PM</td>
+<td>
+<a href="#" class="linked" test-id='31' id='31'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:30 PM</td>
+<td>
+<a href="#" class="linked" test-id='32' id='32'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:42 PM</td>
+<td>
+<a href="#" class="linked" test-id='33' id='33'>testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:44 PM</td>
+<td>
+<a href="#" class="linked" test-id='34' id='34'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:55 PM</td>
+<td>
+<a href="#" class="linked" test-id='35' id='35'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='36' id='36'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:07 PM</td>
+<td>
+<a href="#" class="linked" test-id='37' id='37'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:08 PM</td>
+<td>
+<a href="#" class="linked" test-id='38' id='38'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:10 PM</td>
+<td>
+<a href="#" class="linked" test-id='39' id='39'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:21 PM</td>
+<td>
+<a href="#" class="linked" test-id='40' id='40'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:32 PM</td>
+<td>
+<a href="#" class="linked" test-id='41' id='41'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:32 PM</td>
+<td>
+<a href="#" class="linked" test-id='42' id='42'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:54 PM</td>
+<td>
+<a href="#" class="linked" test-id='46' id='46'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:55 PM</td>
+<td>
+<a href="#" class="linked" test-id='47' id='47'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:00 PM</td>
+<td>
+<a href="#" class="linked" test-id='48' id='48'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:01 PM</td>
+<td>
+<a href="#" class="linked" test-id='49' id='49'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='50' id='50'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='51' id='51'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:11 PM</td>
+<td>
+<a href="#" class="linked" test-id='52' id='52'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:12 PM</td>
+<td>
+<a href="#" class="linked" test-id='53' id='53'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:23 PM</td>
+<td>
+<a href="#" class="linked" test-id='54' id='54'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:24 PM</td>
+<td>
+<a href="#" class="linked" test-id='55' id='55'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:27 PM</td>
+<td>
+<a href="#" class="linked" test-id='56' id='56'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:28 PM</td>
+<td>
+<a href="#" class="linked" test-id='57' id='57'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:29 PM</td>
+<td>
+<a href="#" class="linked" test-id='58' id='58'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:01 PM</td>
+<td>
+<a href="#" class="linked" test-id='59' id='59'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='60' id='60'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:03 PM</td>
+<td>
+<a href="#" class="linked" test-id='61' id='61'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='62' id='62'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='63' id='63'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='64' id='64'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:08 PM</td>
+<td>
+<a href="#" class="linked" test-id='65' id='65'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:09 PM</td>
+<td>
+<a href="#" class="linked" test-id='66' id='66'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:10 PM</td>
+<td>
+<a href="#" class="linked" test-id='67' id='67'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:11 PM</td>
+<td>
+<a href="#" class="linked" test-id='68' id='68'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log pass-bg'>39</span>
+</span>
+<p class="name">Master</p>
+<p class="duration text-sm">39 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>Master</h4>
+<span status="pass" class='badge log pass-bg'>39 passed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:42 PM</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='2' id='2'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='3' id='3'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='4' id='4'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:56:50 PM</td>
+<td>
+<a href="#" class="linked" test-id='5' id='5'>testClasses.TC001_VerifyTagPluginInstallationAndConfiguration</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:57:14 PM</td>
+<td>
+<a href="#" class="linked" test-id='6' id='6'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>18:58:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='17' id='17'>testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:44 PM</td>
+<td>
+<a href="#" class="linked" test-id='34' id='34'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:01:55 PM</td>
+<td>
+<a href="#" class="linked" test-id='35' id='35'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='36' id='36'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:07 PM</td>
+<td>
+<a href="#" class="linked" test-id='37' id='37'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:08 PM</td>
+<td>
+<a href="#" class="linked" test-id='38' id='38'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:10 PM</td>
+<td>
+<a href="#" class="linked" test-id='39' id='39'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:21 PM</td>
+<td>
+<a href="#" class="linked" test-id='40' id='40'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:32 PM</td>
+<td>
+<a href="#" class="linked" test-id='41' id='41'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:32 PM</td>
+<td>
+<a href="#" class="linked" test-id='42' id='42'>testClasses.TC004_VerifyCRUDOperationsOnProjectTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:54 PM</td>
+<td>
+<a href="#" class="linked" test-id='46' id='46'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:02:55 PM</td>
+<td>
+<a href="#" class="linked" test-id='47' id='47'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:00 PM</td>
+<td>
+<a href="#" class="linked" test-id='48' id='48'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:01 PM</td>
+<td>
+<a href="#" class="linked" test-id='49' id='49'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='50' id='50'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='51' id='51'>testClasses.TC005_VerifyCRUDOperationsOnIssueTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:11 PM</td>
+<td>
+<a href="#" class="linked" test-id='52' id='52'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:12 PM</td>
+<td>
+<a href="#" class="linked" test-id='53' id='53'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:23 PM</td>
+<td>
+<a href="#" class="linked" test-id='54' id='54'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:24 PM</td>
+<td>
+<a href="#" class="linked" test-id='55' id='55'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:27 PM</td>
+<td>
+<a href="#" class="linked" test-id='56' id='56'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:28 PM</td>
+<td>
+<a href="#" class="linked" test-id='57' id='57'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:03:29 PM</td>
+<td>
+<a href="#" class="linked" test-id='58' id='58'>testClasses.TC006_VerifyCRUDOperationsOnTimeTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:01 PM</td>
+<td>
+<a href="#" class="linked" test-id='59' id='59'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:02 PM</td>
+<td>
+<a href="#" class="linked" test-id='60' id='60'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:03 PM</td>
+<td>
+<a href="#" class="linked" test-id='61' id='61'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:04 PM</td>
+<td>
+<a href="#" class="linked" test-id='62' id='62'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:05 PM</td>
+<td>
+<a href="#" class="linked" test-id='63' id='63'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:06 PM</td>
+<td>
+<a href="#" class="linked" test-id='64' id='64'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:08 PM</td>
+<td>
+<a href="#" class="linked" test-id='65' id='65'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:09 PM</td>
+<td>
+<a href="#" class="linked" test-id='66' id='66'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:10 PM</td>
+<td>
+<a href="#" class="linked" test-id='67' id='67'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+<tr class="tag-test-status" status="pass">
+<td><span class="badge log pass-bg">Pass</span></td>
+<td>19:04:11 PM</td>
+<td>
+<a href="#" class="linked" test-id='68' id='68'>testClasses.TC007_VerifyIssueFilteringByTags</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Jun 16, 2025 06:56:40 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Jun 16, 2025 07:04:13 PM</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>66</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>2</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='97%'>
+<b>66</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='2%'><b>2</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='94%'><b>66</b> events passed</small></div>
+<div>
+<small data-tooltip='2%'><b>2</b> events failed,
+<b data-tooltip='%'>2</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"testClasses.TC001_VerifyTagPluginInstallationAndConfiguration":0.017,"testClasses.TC001_VerifyTagPluginInstallationAndConfiguration":0.001,"testClasses.TC001_VerifyTagPluginInstallationAndConfiguration":0.001,"testClasses.TC001_VerifyTagPluginInstallationAndConfiguration":0,"testClasses.TC001_VerifyTagPluginInstallationAndConfiguration":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0.205,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0.241,"testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0.001,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0.001,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0.001,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0.001,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC004_VerifyCRUDOperationsOnProjectTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC005_VerifyCRUDOperationsOnIssueTags":0,"testClasses.TC006_VerifyCRUDOperationsOnTimeTags":0,"testClasses.TC006_VerifyCRUDOperationsOnTimeTags":0,"testClasses.TC006_VerifyCRUDOperationsOnTimeTags":0,"testClasses.TC006_VerifyCRUDOperationsOnTimeTags":0,"testClasses.TC006_VerifyCRUDOperationsOnTimeTags":0,"testClasses.TC006_VerifyCRUDOperationsOnTimeTags":0,"testClasses.TC006_VerifyCRUDOperationsOnTimeTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0.001,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0,"testClasses.TC007_VerifyIssueFilteringByTags":0
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 category-container">
+<div class="card">
+<div class="card-header"><p>Tags</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Passed</th><th>Failed</th><th>Skipped</th><th>Others</th><th>Passed %</th></tr></thead><tbody>
+<tr>
+<td>DataDriven</td>
+<td>33</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>94.286%</td>
+</tr>
+<tr>
+<td>Sanity</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Regression</td>
+<td>55</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+<tr>
+<td>Master</td>
+<td>39</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>100%</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Application</td>
+<td>Redmine</td>
+</tr>
+<tr>
+<td>Module</td>
+<td>Tag</td>
+</tr>
+<tr>
+<td>User Name</td>
+<td>Sourabh Singh</td>
+</tr>
+<tr>
+<td>Environment</td>
+<td>QA</td>
+</tr>
+<tr>
+<td>Operating System</td>
+<td>window</td>
+</tr>
+<tr>
+<td>Browser</td>
+<td>chrome</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 66,
+failParent: 2,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 66,
+failEvents: 2,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 2
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c05cd28cde1617b9d0c05a831daff6cb97fd9fd5/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

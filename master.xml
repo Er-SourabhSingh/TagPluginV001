@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="All Test Suite">
+    <parameter name="os" value="window"/>
+    <parameter name="browser" value="chrome"/>
+    <listeners>
+        <listener class-name="utilities.ExtentReportManager"/>
+    </listeners>
+
+    <test thread-count="5" parallel="none" name="TagTestCases">
+        <classes>
+            <class name="testClasses.TC001_VerifyTagPluginInstallationAndConfiguration"/>
+            <class name="testClasses.TC002_VerifyProjectTagsUsingDataDrivenTesting"/>
+            <class name="testClasses.TC003_VerifyTagPermissionsUsingDataDrivenTesting"/>
+            <class name="testClasses.TC004_VerifyCRUDOperationsOnProjectTags"/>
+            <class name="testClasses.TC005_VerifyCRUDOperationsOnIssueTags"/>
+            <class name="testClasses.TC006_VerifyCRUDOperationsOnTimeTags"/>
+            <class name="testClasses.TC007_VerifyIssueFilteringByTags"/>
+        </classes>
+    </test>
+</suite>
